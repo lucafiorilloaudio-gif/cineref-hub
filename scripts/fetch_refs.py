@@ -231,24 +231,25 @@ def fetch_vimeo_staff_picks() -> list[dict]:
 EYECANDY_TECHNIQUE_MAP = {
     "dolly-zoom": ("Dolly Zoom", ["dolly-zoom", "push-in"], ["medium-shot"], ["25mm"]),
     "aerial": ("Aerial / Drone", ["drone-aerial"], ["wide-shot", "high-angle"], ["18mm"]),
-    "push-in": ("Push In", ["push-in"], ["close-up", "medium-shot"], ["35-50mm"]),
-    "pull-out": ("Pull Out", ["pull-out"], ["wide-shot"], ["18mm"]),
+    "dolly-shot": ("Dolly Shot (Push In / Pull Out)", ["push-in", "pull-out"], ["wide-shot", "medium-shot"], ["25mm"]),
     "tracking": ("Tracking Shot", ["tracking-shot"], ["medium-shot"], ["25mm"]),
     "parallax": ("Parallax", ["parallax", "tracking-shot"], ["frame-in-frame"], ["25mm"]),
     "whip-pan": ("Whip Pan", ["whip-pan"], ["medium-shot"], ["25mm"]),
     "tilt": ("Tilt", ["tilt"], ["low-angle", "high-angle"], ["25mm"]),
-    "handheld": ("Handheld", ["handheld"], ["close-up", "pov"], ["25mm"]),
+    "shaky-cam": ("Handheld / Shaky Cam", ["handheld"], ["close-up", "pov"], ["25mm"]),
     "low-angle": ("Low Angle", [], ["low-angle"], ["18mm"]),
     "high-angle": ("High Angle", [], ["high-angle"], ["18mm"]),
-    "pov": ("POV", ["handheld"], ["pov"], ["18mm"]),
+    "first-person-pov": ("First Person POV", ["handheld"], ["pov"], ["18mm"]),
+    "over-the-shoulder": ("Over the Shoulder", [], ["over-the-shoulder", "medium-shot"], ["35-50mm"]),
     "bolt-cam": ("Bolt Cam", ["push-in", "whip-pan"], ["close-up"], ["25mm"]),
     "arc-movement": ("Arc Movement", ["tracking-shot", "parallax"], ["medium-shot"], ["35-50mm"]),
     "flash-cut": ("Flash Cut", ["whip-pan"], ["close-up"], ["35-50mm"]),
     "echo-printing": ("Echo Printing", ["handheld"], ["medium-shot"], ["25mm"]),
     "double-exposure": ("Double Exposure", [], ["silhouette", "close-up"], ["35-50mm"]),
-    "zoom-in": ("Crash Zoom", ["push-in"], ["extreme-close-up"], ["85-135mm"]),
+    "zoom-in": ("Crash Zoom / Push In", ["push-in"], ["extreme-close-up"], ["85-135mm"]),
     "step-printing": ("Step Printing", ["handheld"], ["medium-shot"], ["25mm"]),
     "worms-eye": ("Worm's Eye / Object POV", [], ["low-angle", "pov"], ["18mm"]),
+    "motion-blur": ("Motion Blur", ["handheld", "whip-pan"], ["medium-shot"], ["25mm"]),
 }
 
 
@@ -264,7 +265,10 @@ def fetch_eyecandy() -> list[dict]:
             re.S | re.I,
         )
         for full_href, slug, inner in pattern.findall(page_html):
-            img_m = re.search(r'src="(https://asset\.eyecannndy\.com/media/[^"]+)"', inner)
+            img_m = re.search(
+                r'src="(https://asset\.eyecannndy\.com/media/CACHE/images/(?:clip|technique/thumb)/[^"]+)"',
+                inner,
+            )
             if img_m:
                 found.append((slug.strip("/"), img_m.group(1)))
         return found
@@ -278,8 +282,9 @@ def fetch_eyecandy() -> list[dict]:
 
     home_by_slug = {s: thumb for s, thumb in home_cards}
     target_slugs = [
-        "dolly-zoom", "aerial", "push-in", "pull-out", "tracking",
-        "parallax", "whip-pan", "tilt", "handheld", "low-angle", "pov", "arc-movement",
+        "dolly-zoom", "aerial", "dolly-shot", "tracking", "parallax",
+        "whip-pan", "tilt", "shaky-cam", "over-the-shoulder",
+        "first-person-pov", "high-angle", "low-angle", "arc-movement",
     ]
     candidates: list[tuple[str, str]] = []
     for slug in target_slugs:
@@ -287,8 +292,11 @@ def fetch_eyecandy() -> list[dict]:
             candidates.append((slug, home_by_slug[slug]))
             continue
         try:
-            tech_html = fetch_text(f"https://eyecannndy.com/technique/{slug}", timeout=8, max_bytes=60000)
-            img_m = re.search(r'https://asset\.eyecannndy\.com/media/[^"\'\s<>]+\.(?:gif|jpg|jpeg|png|webp)', tech_html)
+            tech_html = fetch_text(f"https://eyecannndy.com/technique/{slug}", timeout=12)
+            img_m = re.search(
+                r'https://asset\.eyecannndy\.com/media/CACHE/images/(?:clip|technique/thumb)/[^"\'\s<>]+\.(?:gif|jpg|jpeg|png|webp)',
+                tech_html,
+            )
             if img_m:
                 candidates.append((slug, img_m.group(0)))
             time.sleep(0.15)
@@ -298,7 +306,7 @@ def fetch_eyecandy() -> list[dict]:
     candidates.extend(home_cards)
 
     for slug, thumb in candidates:
-        if slug in seen_slugs or len(items) >= 20:
+        if slug in seen_slugs or len(items) >= 22:
             continue
         seen_slugs.add(slug)
 
@@ -339,6 +347,11 @@ SHOTCAFE_TAGS = [
     ("neon", ["medium-shot", "close-up"], ["night-neon", "moody-dark"], ["25mm"], "Neon"),
     ("golden+hour", ["wide-shot", "medium-shot"], ["golden-hour", "natural-light"], ["35-50mm"], "Golden Hour"),
     ("wide+shot", ["wide-shot"], ["natural-light"], ["18mm"], "Wide Shot"),
+    ("window", ["frame-in-frame", "medium-shot"], ["natural-light", "backlight"], ["25mm"], "Window"),
+    ("eyes", ["extreme-close-up", "close-up"], ["moody-dark"], ["85-135mm"], "Eyes"),
+    ("portrait", ["close-up", "medium-shot"], ["natural-light"], ["35-50mm", "85-135mm"], "Portrait"),
+    ("night", ["wide-shot", "silhouette"], ["blue-hour", "night-neon", "moody-dark"], ["25mm"], "Night"),
+    ("stairs", ["high-angle", "frame-in-frame"], ["moody-dark"], ["18mm"], "Stairs"),
 ]
 
 
@@ -463,6 +476,61 @@ def fetch_nowness() -> list[dict]:
     return items
 
 
+def fetch_behance() -> list[dict]:
+    items: list[dict] = []
+    try:
+        rss_xml = fetch_text("https://www.behance.net/feeds/projects", timeout=12)
+        root = ET.fromstring(rss_xml)
+    except Exception as exc:
+        print(f"[Behance] avviso RSS: {exc}")
+        return items
+
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for idx, entry in enumerate(root.findall(".//item")):
+        if len(items) >= 10:
+            break
+        try:
+            title = strip_html(entry.findtext("title") or "")
+            link = (entry.findtext("link") or "").strip()
+            raw_desc = entry.findtext("description") or ""
+            if not title or not link or title.count("?") >= 3:
+                continue
+
+            img_m = re.search(r"""src=['"](https://mir-s3-cdn-cf\.behance\.net/[^'"]+)['"]""", raw_desc)
+            if not img_m:
+                continue
+            thumb = html.unescape(img_m.group(1))
+            desc = strip_html(raw_desc)
+
+            combined = f"{title} {desc[:220]}"
+            shots, moves, lights, focals = infer_tags_from_text(combined)
+            if not lights:
+                lights = ["natural-light"]
+
+            proj_id_m = re.search(r"/gallery/(\d+)/", link)
+            pid = proj_id_m.group(1) if proj_id_m else str(idx)
+            items.append({
+                "id": f"bh-{pid}",
+                "title": title,
+                "source": "Behance",
+                "sourceId": "behance",
+                "category": "Moodboard & Lookbook",
+                "mediaType": "still",
+                "shotTypes": shots,
+                "cameraMoves": moves,
+                "lighting": lights,
+                "focalLengths": focals,
+                "tags": ["behance", "visual design", "lookbook"],
+                "url": link,
+                "thumbnail": thumb,
+                "meta": "Behance · Featured Project",
+                "addedAt": today,
+            })
+        except Exception:
+            continue
+    return items
+
+
 def load_curated_seed() -> list[dict]:
     if not SEED_PATH.exists():
         return []
@@ -492,6 +560,7 @@ def main() -> None:
         fetch_filmgrab(),
         fetch_vimeo_staff_picks(),
         fetch_nowness(),
+        fetch_behance(),
     ]
     seed_items = load_curated_seed()
 
@@ -503,7 +572,8 @@ def main() -> None:
         for item in group:
             uid = item.get("id")
             url = item.get("url")
-            if not uid or not url:
+            thumb = (item.get("thumbnail") or "").strip()
+            if not uid or not url or not thumb.startswith("https://"):
                 continue
             if uid in seen_ids or url in seen_urls:
                 continue

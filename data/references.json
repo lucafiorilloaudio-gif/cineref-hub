@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T13:40:38Z",
+  "updatedAt": "2026-12-04T13:59:56Z",
   "counts": {
-    "total": 87,
-    "shotcafe": 23,
+    "total": 101,
+    "shotcafe": 33,
     "filmgrab": 16,
     "eyecandy": 22,
     "vimeo": 12,
     "nowness": 8,
-    "behance": 6
+    "behance": 10
   },
   "items": [
     {
@@ -157,40 +157,31 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-cinematography-hub",
-      "title": "Behance — Cinematography & Color Grading Projects",
+      "id": "bh-259325737",
+      "title": "Armadin Brand Identity & Website Design",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
         "wide-shot",
-        "frame-in-frame",
-        "silhouette"
+        "extreme-close-up"
       ],
-      "cameraMoves": [
-        "tracking-shot",
-        "drone-aerial",
-        "parallax"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "moody-dark",
-        "night-neon",
-        "backlight"
+        "night-neon"
       ],
       "focalLengths": [
-        "25mm",
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
         "behance",
-        "cinematography",
-        "color grading",
+        "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/search/projects/cinematography",
-      "thumbnail": "",
-      "meta": "Behance · Ricerca Cinematography",
+      "url": "https://www.behance.net/gallery/259325737/Armadin-Brand-Identity-Website-Design",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/3de98c259325737.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.jpg",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -222,33 +213,34 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-whip-pan",
-      "title": "Whip Pan — Tecnica Visiva",
+      "id": "ec-aerial",
+      "title": "Aerial / Drone — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "medium-shot"
+        "wide-shot",
+        "high-angle"
       ],
       "cameraMoves": [
-        "whip-pan"
+        "drone-aerial"
       ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "18mm"
       ],
       "tags": [
-        "whip pan",
+        "aerial / drone",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/whip-pan",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/Mar-28-202319-12-01/9e5f08cd59aa84d83ba0168d1a7f5dfc.gif",
-      "meta": "Eyecandy · Whip Pan",
+      "url": "https://eyecannndy.com/technique/aerial",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Apr-06-202302-15-26/fca9cc1c76ff974ccb672b754dbfabd6.gif",
+      "meta": "Eyecandy · Aerial / Drone",
       "addedAt": "2026-12-04"
     },
     {
@@ -337,38 +329,30 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-film-stills-moodboard",
-      "title": "Behance — Film Stills & Anamorphic Framing",
+      "id": "bh-257799741",
+      "title": "Freehand Type",
       "source": "Behance",
       "sourceId": "behance",
-      "category": "Inquadratura",
+      "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot",
-        "medium-shot",
-        "over-the-shoulder"
+        "wide-shot"
       ],
-      "cameraMoves": [
-        "push-in"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "golden-hour",
-        "natural-light",
-        "fog"
+        "natural-light"
       ],
       "focalLengths": [
-        "18mm",
         "25mm"
       ],
       "tags": [
         "behance",
-        "film stills",
-        "anamorphic",
-        "framing"
+        "visual design",
+        "lookbook"
       ],
-      "url": "https://www.behance.net/search/projects/film%20stills",
-      "thumbnail": "",
-      "meta": "Behance · Film Stills",
+      "url": "https://www.behance.net/gallery/257799741/Freehand-Type",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/b48953257799741.Y3JvcCwxNzY2LDEzODIsMTE4LDA.png",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -400,34 +384,35 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-arc-movement",
-      "title": "Arc Movement — Tecnica Visiva",
+      "id": "ec-dolly-shot",
+      "title": "Dolly Shot (Push In / Pull Out) — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
-      "mediaType": "still",
+      "mediaType": "gif",
       "shotTypes": [
+        "wide-shot",
         "medium-shot"
       ],
       "cameraMoves": [
-        "tracking-shot",
-        "parallax"
+        "push-in",
+        "pull-out"
       ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "arc movement",
+        "dolly shot (push in / pull out)",
         "eyecandy",
         "technique",
-        "visual"
+        "gif"
       ],
-      "url": "https://eyecannndy.com/technique/arc-movement",
-      "thumbnail": "https://asset.eyecannndy.com/media/technique/bg/2023/12/24/eyecandy-background_copy.jpg",
-      "meta": "Eyecandy · Arc Movement",
+      "url": "https://eyecannndy.com/technique/dolly-shot",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_52454ad7a132718edaf7968e70ad5486_b19ba11f_540/352f0cc0dea3a240023869c6a3cc7655.gif",
+      "meta": "Eyecandy · Dolly Shot (Push In / Pull Out)",
       "addedAt": "2026-12-04"
     },
     {
@@ -520,37 +505,30 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-editorial-portrait",
-      "title": "Behance — Editorial Portrait & Telephoto Compression",
+      "id": "bh-259351683",
+      "title": "VESPER.",
       "source": "Behance",
       "sourceId": "behance",
-      "category": "Luce & Ritratto",
+      "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "close-up",
-        "extreme-close-up",
-        "medium-shot"
+        "wide-shot"
       ],
       "cameraMoves": [],
       "lighting": [
-        "backlight",
-        "golden-hour",
         "natural-light"
       ],
       "focalLengths": [
-        "35-50mm",
-        "85-135mm"
+        "25mm"
       ],
       "tags": [
         "behance",
-        "portrait",
-        "85mm",
-        "editorial",
-        "natural light"
+        "visual design",
+        "lookbook"
       ],
-      "url": "https://www.behance.net/search/projects/editorial%20portrait",
-      "thumbnail": "",
-      "meta": "Behance · Editorial Portrait",
+      "url": "https://www.behance.net/gallery/259351683/VESPER",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f45558259351683.Y3JvcCwyMjI5LDE3NDQsNTUsMA.png",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -584,34 +562,33 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-flash-cut",
-      "title": "Flash Cut — Tecnica Visiva",
+      "id": "ec-tracking",
+      "title": "Tracking Shot — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "close-up"
+        "medium-shot"
       ],
       "cameraMoves": [
-        "whip-pan"
+        "tracking-shot"
       ],
       "lighting": [
-        "moody-dark",
-        "night-neon"
+        "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "flash cut",
+        "tracking shot",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/flash-cut",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-31T204728.459/f832cb33398fbf18abd749f780226809.gif",
-      "meta": "Eyecandy · Flash Cut",
+      "url": "https://eyecannndy.com/technique/tracking",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_v4FoEKk/8bb9fffc928718e09e8d16d32c493dfd.gif",
+      "meta": "Eyecandy · Tracking Shot",
       "addedAt": "2026-12-04"
     },
     {
@@ -704,36 +681,32 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-photography-galleries",
-      "title": "Behance — Curated Photography Galleries",
+      "id": "bh-259399659",
+      "title": "SargaCycle",
       "source": "Behance",
       "sourceId": "behance",
-      "category": "Fotografia",
+      "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "low-angle",
-        "high-angle",
-        "frame-in-frame"
+        "wide-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "tilt"
+      ],
       "lighting": [
-        "blue-hour",
-        "fog",
-        "forest"
+        "natural-light"
       ],
       "focalLengths": [
-        "18mm",
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
         "behance",
-        "photography",
-        "curated",
-        "galleries"
+        "visual design",
+        "lookbook"
       ],
-      "url": "https://www.behance.net/galleries/photography",
-      "thumbnail": "",
-      "meta": "Behance · Gallerie Fotografia",
+      "url": "https://www.behance.net/gallery/259399659/SargaCycle",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/2766e3259399659.Y3JvcCwxMjEyLDk0OCwwLDA.png",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -767,17 +740,18 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-echo-printing",
-      "title": "Echo Printing — Tecnica Visiva",
+      "id": "ec-parallax",
+      "title": "Parallax — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "medium-shot"
+        "frame-in-frame"
       ],
       "cameraMoves": [
-        "handheld"
+        "parallax",
+        "tracking-shot"
       ],
       "lighting": [
         "natural-light"
@@ -786,14 +760,14 @@
         "25mm"
       ],
       "tags": [
-        "echo printing",
+        "parallax",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/echo-printing",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/19/Vincent_Haycock_-_Echo_printing/e6b9699aac7dda693638c35210f39bec.gif",
-      "meta": "Eyecandy · Echo Printing",
+      "url": "https://eyecannndy.com/technique/parallax",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Mar-27-202314-52-29/9955f0a790a0b9b3fa49224be5cb0236.gif",
+      "meta": "Eyecandy · Parallax",
       "addedAt": "2026-12-04"
     },
     {
@@ -885,40 +859,30 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-neon-night-cinema",
-      "title": "Behance — Night Neon & Cyber Lighting Studies",
+      "id": "bh-249222005",
+      "title": "BENEATH",
       "source": "Behance",
       "sourceId": "behance",
-      "category": "Luce & Atmosfera",
+      "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "medium-shot",
-        "low-angle",
-        "silhouette"
+        "wide-shot"
       ],
-      "cameraMoves": [
-        "handheld",
-        "tracking-shot"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "night-neon",
-        "moody-dark",
-        "blue-hour"
+        "natural-light"
       ],
       "focalLengths": [
-        "25mm",
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
         "behance",
-        "neon",
-        "night",
-        "moody",
-        "lighting"
+        "visual design",
+        "lookbook"
       ],
-      "url": "https://www.behance.net/search/projects/neon%20cinematography",
-      "thumbnail": "",
-      "meta": "Behance · Neon & Night",
+      "url": "https://www.behance.net/gallery/249222005/BENEATH",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/663872249222005.Y3JvcCwxOTE3LDE1MDAsMCww.jpg",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -952,33 +916,33 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-double-exposure",
-      "title": "Double Exposure — Tecnica Visiva",
+      "id": "ec-whip-pan",
+      "title": "Whip Pan — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "silhouette",
-        "close-up"
+        "medium-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "whip-pan"
+      ],
       "lighting": [
-        "moody-dark",
-        "night-neon"
+        "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "double exposure",
+        "whip pan",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/double-exposure",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/09/original_46a9b40f0d0204adbcd97faaf80fff9c/1b7e1664a491067ff7a267aa853e54de.gif",
-      "meta": "Eyecandy · Double Exposure",
+      "url": "https://eyecannndy.com/technique/whip-pan",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/Mar-28-202319-12-01/9e5f08cd59aa84d83ba0168d1a7f5dfc.gif",
+      "meta": "Eyecandy · Whip Pan",
       "addedAt": "2026-12-04"
     },
     {
@@ -1068,40 +1032,30 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "behance-director-treatment",
-      "title": "Behance — Director Treatments & Storyboard Decks",
+      "id": "bh-259280815",
+      "title": "kwanghoshin oil painting 2026-12-01",
       "source": "Behance",
       "sourceId": "behance",
-      "category": "Pre-Produzione",
+      "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot",
-        "over-the-shoulder",
-        "pov"
+        "wide-shot"
       ],
-      "cameraMoves": [
-        "pull-out",
-        "dolly-zoom",
-        "whip-pan"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "natural-light",
-        "moody-dark"
+        "natural-light"
       ],
       "focalLengths": [
-        "18mm",
-        "25mm",
-        "85-135mm"
+        "25mm"
       ],
       "tags": [
         "behance",
-        "treatment",
-        "storyboard",
-        "director"
+        "visual design",
+        "lookbook"
       ],
-      "url": "https://www.behance.net/search/projects/director%20treatment",
-      "thumbnail": "",
-      "meta": "Behance · Director Treatments",
+      "url": "https://www.behance.net/gallery/259280815/kwanghoshin-oil-painting-2026-12-01",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/27dc88259280815.Y3JvcCwzMTgyLDI0ODgsMCw4ODI.jpg",
+      "meta": "Behance · Featured Project",
       "addedAt": "2026-12-04"
     },
     {
@@ -1134,18 +1088,18 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-bolt-cam",
-      "title": "Bolt Cam — Tecnica Visiva",
+      "id": "ec-tilt",
+      "title": "Tilt — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "close-up"
+        "low-angle",
+        "high-angle"
       ],
       "cameraMoves": [
-        "push-in",
-        "whip-pan"
+        "tilt"
       ],
       "lighting": [
         "natural-light"
@@ -1154,14 +1108,14 @@
         "25mm"
       ],
       "tags": [
-        "bolt cam",
+        "tilt",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/bolt-cam",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/25/Dave_Meyers_-_Bolt_Cam/6d040c1ac8ecbc62bab4d21c522e5509.gif",
-      "meta": "Eyecandy · Bolt Cam",
+      "url": "https://eyecannndy.com/technique/tilt",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/03/Apr-17-202323-41-51/e6e1c998d542a42042e21e654481cfa2.gif",
+      "meta": "Eyecandy · Tilt",
       "addedAt": "2026-12-04"
     },
     {
@@ -1252,6 +1206,33 @@
       "addedAt": "2026-12-04"
     },
     {
+      "id": "bh-258550291",
+      "title": "Huxter",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/258550291/Huxter",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/a68e68258550291.Y3JvcCwxMzUwLDEwNTUsMCwxMw.jpg",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "sc-1056",
       "title": "Bronson (2008) — Silhouette",
       "source": "ShotCafe",
@@ -1281,33 +1262,34 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-zoom-in",
-      "title": "Crash Zoom — Tecnica Visiva",
+      "id": "ec-shaky-cam",
+      "title": "Handheld / Shaky Cam — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "extreme-close-up"
+        "close-up",
+        "pov"
       ],
       "cameraMoves": [
-        "push-in"
+        "handheld"
       ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "85-135mm"
+        "25mm"
       ],
       "tags": [
-        "crash zoom",
+        "handheld / shaky cam",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/zoom-in",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/19/Fiona_Jane_-_Crash_Zoom/65b65eb8ed8c913d8c0432c1a5a3279c.gif",
-      "meta": "Eyecandy · Crash Zoom",
+      "url": "https://eyecannndy.com/technique/shaky-cam",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_2XVvcIR/60c787812b2990c9e7a0fddd35f49d78.gif",
+      "meta": "Eyecandy · Handheld / Shaky Cam",
       "addedAt": "2026-12-04"
     },
     {
@@ -1397,6 +1379,33 @@
       "addedAt": "2026-12-04"
     },
     {
+      "id": "bh-258909967",
+      "title": "Twilight Border: The Folded Wonderland",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "blue-hour"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/258909967/Twilight-Border-The-Folded-Wonderland",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/b1e512258909967.Y3JvcCwyMDQ4LDE2MDEsMCwyMzM.png",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "sc-1524",
       "title": "Punch-Drunk Love (1999) — Silhouette",
       "source": "ShotCafe",
@@ -1426,33 +1435,32 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-step-printing",
-      "title": "Step Printing — Tecnica Visiva",
+      "id": "ec-over-the-shoulder",
+      "title": "Over the Shoulder — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Movimento Camera",
+      "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
+        "over-the-shoulder",
         "medium-shot"
       ],
-      "cameraMoves": [
-        "handheld"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "step printing",
+        "over the shoulder",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/step-printing",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/14/trimediting_281860788_551948849654096_4709793541408963767_n_1/3add4a13563f295d922012c55d5648ad.gif",
-      "meta": "Eyecandy · Step Printing",
+      "url": "https://eyecannndy.com/technique/over-the-shoulder",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_GBclm9h/d852248b266594100f4f1a6fb387d392.gif",
+      "meta": "Eyecandy · Over the Shoulder",
       "addedAt": "2026-12-04"
     },
     {
@@ -1513,6 +1521,33 @@
       "addedAt": "2026-11-08"
     },
     {
+      "id": "bh-259141381",
+      "title": "Crushgrind",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/259141381/Crushgrind",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/db668d259141381.Y3JvcCwxMTc4LDkyMiwxMjUsMA.png",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "sc-572",
       "title": "Fight Club (1999) — Neon",
       "source": "ShotCafe",
@@ -1542,17 +1577,18 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-worms-eye",
-      "title": "Worm's Eye / Object POV — Tecnica Visiva",
+      "id": "ec-first-person-pov",
+      "title": "First Person POV — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "low-angle",
         "pov"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "handheld"
+      ],
       "lighting": [
         "natural-light"
       ],
@@ -1560,14 +1596,14 @@
         "18mm"
       ],
       "tags": [
-        "worm's eye / object pov",
+        "first person pov",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/worms-eye",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/03/19/Luciana_Baldovino_-_Object_POV/51cac2e11a4c91686fe1364702d08b8c.gif",
-      "meta": "Eyecandy · Worm's Eye / Object POV",
+      "url": "https://eyecannndy.com/technique/first-person-pov",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/Red_Dead_Redemption_2_Features_a_Hilarious_Drunken_Sequence_1_eyXOcmq/5af5a21034afeb7308b2f87803e209cc.gif",
+      "meta": "Eyecandy · First Person POV",
       "addedAt": "2026-12-04"
     },
     {
@@ -1628,6 +1664,33 @@
       "addedAt": "2026-11-17"
     },
     {
+      "id": "bh-259309607",
+      "title": "Red Skin",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/259309607/Red-Skin",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f31770259309607.Y3JvcCw1MTcsNDA0LDQzMCwyNDE.jpg",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-04"
+    },
+    {
       "id": "sc-676",
       "title": "The Place Beyond The Pines (2012) — Neon",
       "source": "ShotCafe",
@@ -1657,31 +1720,31 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-locked-on",
-      "title": "Locked On — Tecnica Visiva",
+      "id": "ec-high-angle",
+      "title": "High Angle — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "high-angle"
       ],
       "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "18mm"
       ],
       "tags": [
-        "locked on",
+        "high angle",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/locked-on",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/23/Mar-31-202321-05-57/9c18a31da91796a30f02e578da2b94d8.gif",
-      "meta": "Eyecandy · Locked On",
+      "url": "https://eyecannndy.com/technique/high-angle",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Nu_Genea_-_Marechia_with_Celia_Kameni_Official_Video_ScwiM62/f74860ba611ac4feb96cf4cf14c806c5.gif",
+      "meta": "Eyecandy · High Angle",
       "addedAt": "2026-12-04"
     },
     {
@@ -1771,31 +1834,31 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-fixed-camera",
-      "title": "Fixed Camera — Tecnica Visiva",
+      "id": "ec-low-angle",
+      "title": "Low Angle — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "low-angle"
       ],
       "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "18mm"
       ],
       "tags": [
-        "fixed camera",
+        "low angle",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/fixed-camera",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/20/Andrew_Niccol_-_Extreme_Close-Up/40d1ac5b55b6228ae2ed5f5dd51ba9ff.gif",
-      "meta": "Eyecandy · Fixed Camera",
+      "url": "https://eyecannndy.com/technique/low-angle",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/07/FF_2ClQR7S/860561ffe27191c5c128975238d59511.gif",
+      "meta": "Eyecandy · Low Angle",
       "addedAt": "2026-12-04"
     },
     {
@@ -1885,31 +1948,34 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-motion-blur",
-      "title": "Motion Blur — Tecnica Visiva",
+      "id": "ec-arc-movement",
+      "title": "Arc Movement — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "medium-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "tracking-shot",
+        "parallax"
+      ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "motion blur",
+        "arc movement",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/motion-blur",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/20/Vincent_Haycock_-_Echo_printing_1/b55473399610cd2e379d42b5d83d2c8c.gif",
-      "meta": "Eyecandy · Motion Blur",
+      "url": "https://eyecannndy.com/technique/arc-movement",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/Kid_Culture_-_KEEP_IT_Official_Music_Video_6xuzfkd/3fffb2aade8cd7629e6f178c3894a285.gif",
+      "meta": "Eyecandy · Arc Movement",
       "addedAt": "2026-12-04"
     },
     {
@@ -1973,31 +2039,34 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-collage",
-      "title": "Collage — Tecnica Visiva",
+      "id": "ec-flash-cut",
+      "title": "Flash Cut — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "close-up"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "whip-pan"
+      ],
       "lighting": [
-        "natural-light"
+        "moody-dark",
+        "night-neon"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "collage",
+        "flash cut",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/collage",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/18/JID_FALLON_FINAL_010624/f7fb0c0381c4192f8adc6d738e6f1759.gif",
-      "meta": "Eyecandy · Collage",
+      "url": "https://eyecannndy.com/technique/flash-cut",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-31T204728.459/f832cb33398fbf18abd749f780226809.gif",
+      "meta": "Eyecandy · Flash Cut",
       "addedAt": "2026-12-04"
     },
     {
@@ -2060,16 +2129,18 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-projections",
-      "title": "Projections — Tecnica Visiva",
+      "id": "ec-echo-printing",
+      "title": "Echo Printing — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "medium-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "handheld"
+      ],
       "lighting": [
         "natural-light"
       ],
@@ -2077,14 +2148,14 @@
         "25mm"
       ],
       "tags": [
-        "projections",
+        "echo printing",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/projections",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/20/2DowntownKayoto-Changedit/be42d9861f68171453b046e48ed914c6.gif",
-      "meta": "Eyecandy · Projections",
+      "url": "https://eyecannndy.com/technique/echo-printing",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/19/Vincent_Haycock_-_Echo_printing/e6b9699aac7dda693638c35210f39bec.gif",
+      "meta": "Eyecandy · Echo Printing",
       "addedAt": "2026-12-04"
     },
     {
@@ -2144,31 +2215,33 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-wigglegram",
-      "title": "Wigglegram — Tecnica Visiva",
+      "id": "ec-double-exposure",
+      "title": "Double Exposure — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "silhouette",
+        "close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "natural-light"
+        "moody-dark",
+        "night-neon"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "wigglegram",
+        "double exposure",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/wigglegram",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-29T113359.535/b6620ffcb3a154be88353fba53314195.gif",
-      "meta": "Eyecandy · Wigglegram",
+      "url": "https://eyecannndy.com/technique/double-exposure",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/09/original_46a9b40f0d0204adbcd97faaf80fff9c/1b7e1664a491067ff7a267aa853e54de.gif",
+      "meta": "Eyecandy · Double Exposure",
       "addedAt": "2026-12-04"
     },
     {
@@ -2230,32 +2303,34 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-double-dolly",
-      "title": "Double Dolly — Tecnica Visiva",
+      "id": "ec-bolt-cam",
+      "title": "Bolt Cam — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "close-up"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "push-in",
+        "whip-pan"
+      ],
       "lighting": [
-        "moody-dark",
-        "night-neon"
+        "natural-light"
       ],
       "focalLengths": [
         "25mm"
       ],
       "tags": [
-        "double dolly",
+        "bolt cam",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/double-dolly",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2025/02/10/Doechii_-_DENIAL_IS_A_RIVER_Official_Video/4a3e96f72447d94d851f5043b8c65e73.gif",
-      "meta": "Eyecandy · Double Dolly",
+      "url": "https://eyecannndy.com/technique/bolt-cam",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/25/Dave_Meyers_-_Bolt_Cam/6d040c1ac8ecbc62bab4d21c522e5509.gif",
+      "meta": "Eyecandy · Bolt Cam",
       "addedAt": "2026-12-04"
     },
     {
@@ -2286,67 +2361,184 @@
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-match-cut",
-      "title": "Match Cut — Tecnica Visiva",
+      "id": "ec-zoom-in",
+      "title": "Crash Zoom / Push In — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot"
+        "extreme-close-up"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "push-in"
+      ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "85-135mm"
       ],
       "tags": [
-        "match cut",
+        "crash zoom / push in",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/match-cut",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/11/Gibson_Hazard_-_Camera_Roll/5cbd924562bbab1c7ced4258860d5a72.gif",
-      "meta": "Eyecandy · Match Cut",
+      "url": "https://eyecannndy.com/technique/zoom-in",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/19/Fiona_Jane_-_Crash_Zoom/65b65eb8ed8c913d8c0432c1a5a3279c.gif",
+      "meta": "Eyecandy · Crash Zoom / Push In",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-shotcafe-ots",
-      "title": "ShotCafe — Over the Shoulder Dialogue Framing",
+      "id": "sc-451",
+      "title": "Leon: The Professional (1994) — Window",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
-        "over-the-shoulder",
+        "frame-in-frame",
         "medium-shot"
       ],
       "cameraMoves": [],
       "lighting": [
         "natural-light",
-        "moody-dark"
+        "backlight"
       ],
       "focalLengths": [
-        "35-50mm",
-        "85-135mm"
+        "25mm"
       ],
       "tags": [
-        "over the shoulder",
-        "dialogue",
-        "35-50mm",
-        "portrait"
+        "window",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://shot.cafe/tag/over+the+shoulder",
-      "thumbnail": "",
-      "meta": "ShotCafe · Tag Over the Shoulder",
+      "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-451",
+      "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-451.jpg",
+      "meta": "ShotCafe · Tag Window",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-transition",
-      "title": "Transition — Tecnica Visiva",
+      "id": "ec-step-printing",
+      "title": "Step Printing — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Movimento Camera",
+      "mediaType": "gif",
+      "shotTypes": [
+        "medium-shot"
+      ],
+      "cameraMoves": [
+        "handheld"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "step printing",
+        "eyecandy",
+        "technique",
+        "gif"
+      ],
+      "url": "https://eyecannndy.com/technique/step-printing",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/14/trimediting_281860788_551948849654096_4709793541408963767_n_1/3add4a13563f295d922012c55d5648ad.gif",
+      "meta": "Eyecandy · Step Printing",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-464",
+      "title": "Leon: The Professional (1994) — Window",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "frame-in-frame",
+        "medium-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light",
+        "backlight"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "window",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-464",
+      "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-464.jpg",
+      "meta": "ShotCafe · Tag Window",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "ec-worms-eye",
+      "title": "Worm's Eye / Object POV — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Inquadratura",
+      "mediaType": "gif",
+      "shotTypes": [
+        "low-angle",
+        "pov"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "worm's eye / object pov",
+        "eyecandy",
+        "technique",
+        "gif"
+      ],
+      "url": "https://eyecannndy.com/technique/worms-eye",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/03/19/Luciana_Baldovino_-_Object_POV/51cac2e11a4c91686fe1364702d08b8c.gif",
+      "meta": "Eyecandy · Worm's Eye / Object POV",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-697",
+      "title": "The Place Beyond The Pines (2012) — Window",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "frame-in-frame",
+        "medium-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light",
+        "backlight"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "window",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/window#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-697",
+      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-697.jpg",
+      "meta": "ShotCafe · Tag Window",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "ec-locked-on",
+      "title": "Locked On — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
@@ -2362,19 +2554,19 @@
         "25mm"
       ],
       "tags": [
-        "transition",
+        "locked on",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/transition",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/01/28/Scale_Shift/4c715e4af55b11036bbe67bf41cd05e5.gif",
-      "meta": "Eyecandy · Transition",
+      "url": "https://eyecannndy.com/technique/locked-on",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/23/Mar-31-202321-05-57/9c18a31da91796a30f02e578da2b94d8.gif",
+      "meta": "Eyecandy · Locked On",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-shotcafe-ecu",
-      "title": "ShotCafe — Extreme Close Up & Macro Tension",
+      "id": "sc-614",
+      "title": "Fight Club (1999) — Eyes",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Inquadratura",
@@ -2385,32 +2577,30 @@
       ],
       "cameraMoves": [],
       "lighting": [
-        "moody-dark",
-        "backlight"
+        "moody-dark"
       ],
       "focalLengths": [
         "85-135mm"
       ],
       "tags": [
-        "extreme close up",
-        "close up",
-        "telephoto",
-        "detail"
+        "eyes",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://shot.cafe/tag/extreme+close+up",
-      "thumbnail": "",
-      "meta": "ShotCafe · Tag Extreme Close Up",
+      "url": "https://shot.cafe/tag/eyes#fight-club-1999/fight-club-1999-614",
+      "thumbnail": "https://shot.cafe/images/t/fight-club-1999-614.jpg",
+      "meta": "ShotCafe · Tag Eyes",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "ec-shadow-box",
-      "title": "Shadow Box — Tecnica Visiva",
+      "id": "ec-fixed-camera",
+      "title": "Fixed Camera — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "silhouette"
+        "wide-shot"
       ],
       "cameraMoves": [],
       "lighting": [
@@ -2420,87 +2610,165 @@
         "25mm"
       ],
       "tags": [
-        "shadow box",
+        "fixed camera",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/shadow-box",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/03/25/f/8f4154073d1341247a9162bb506ec432.gif",
-      "meta": "Eyecandy · Shadow Box",
+      "url": "https://eyecannndy.com/technique/fixed-camera",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/20/Andrew_Niccol_-_Extreme_Close-Up/40d1ac5b55b6228ae2ed5f5dd51ba9ff.gif",
+      "meta": "Eyecandy · Fixed Camera",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-shotcafe-frameinframe",
-      "title": "ShotCafe — Frame in Frame Architectural Composition",
+      "id": "sc-856",
+      "title": "Gravity (2013) — Eyes",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
-        "frame-in-frame",
-        "wide-shot"
+        "extreme-close-up",
+        "close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "natural-light",
-        "blue-hour"
+        "moody-dark"
       ],
       "focalLengths": [
-        "18mm",
-        "25mm"
+        "85-135mm"
       ],
       "tags": [
-        "frame in frame",
-        "symmetry",
-        "architecture",
-        "18mm"
+        "eyes",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://shot.cafe/tag/frame+within+a+frame",
-      "thumbnail": "",
-      "meta": "ShotCafe · Tag Frame in Frame",
+      "url": "https://shot.cafe/tag/eyes#gravity-2013/gravity-2013-856",
+      "thumbnail": "https://shot.cafe/images/t/gravity-2013-856.jpg",
+      "meta": "ShotCafe · Tag Eyes",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-eyecandy-parallax",
-      "title": "Eyecandy — Parallax & Foreground Depth Motion",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Movimento Camera",
-      "mediaType": "gif",
-      "shotTypes": [
-        "medium-shot",
-        "frame-in-frame"
-      ],
-      "cameraMoves": [
-        "parallax",
-        "tracking-shot"
-      ],
-      "lighting": [
-        "natural-light",
-        "forest"
-      ],
-      "focalLengths": [
-        "25mm",
-        "35-50mm"
-      ],
-      "tags": [
-        "parallax",
-        "tracking",
-        "depth",
-        "camera movement"
-      ],
-      "url": "https://eyecannndy.com/technique/parallax",
-      "thumbnail": "",
-      "meta": "Eyecandy · Tecnica Parallax",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "seed-shotcafe-bluehour",
-      "title": "ShotCafe — Blue Hour & Twilight Exteriors",
+      "id": "sc-1544",
+      "title": "The Diving Bell and the Butterfly (2007) — Eyes",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
-      "category": "Luce & Atmosfera",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "extreme-close-up",
+        "close-up"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "85-135mm"
+      ],
+      "tags": [
+        "eyes",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/eyes#the-diving-bell-and-the-butterfly-2007/the-diving-bell-and-the-butterfly-2007-1544",
+      "thumbnail": "https://shot.cafe/images/t/the-diving-bell-and-the-butterfly-2007-1544.png",
+      "meta": "ShotCafe · Tag Eyes",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-733",
+      "title": "The Master (2012) — Portrait",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "close-up",
+        "medium-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "35-50mm",
+        "85-135mm"
+      ],
+      "tags": [
+        "portrait",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/portrait#the-master-2012/the-master-2012-733",
+      "thumbnail": "https://shot.cafe/images/t/the-master-2012-733.jpg",
+      "meta": "ShotCafe · Tag Portrait",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-2164",
+      "title": "The Royal Tenenbaums (2001) — Portrait",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "close-up",
+        "medium-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "35-50mm",
+        "85-135mm"
+      ],
+      "tags": [
+        "portrait",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/portrait#the-royal-tenenbaums-2001/the-royal-tenenbaums-2001-2164",
+      "thumbnail": "https://shot.cafe/images/t/the-royal-tenenbaums-2001-2164.png",
+      "meta": "ShotCafe · Tag Portrait",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-3745",
+      "title": "Rushmore (1998) — Portrait",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "close-up",
+        "medium-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "35-50mm",
+        "85-135mm"
+      ],
+      "tags": [
+        "portrait",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/portrait#rushmore-1998/rushmore-1998-3745",
+      "thumbnail": "https://shot.cafe/images/t/rushmore-1998-3745.png",
+      "meta": "ShotCafe · Tag Portrait",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-230",
+      "title": "Life Is Beautiful (1997) — Night",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
         "wide-shot",
@@ -2509,87 +2777,164 @@
       "cameraMoves": [],
       "lighting": [
         "blue-hour",
+        "night-neon",
         "moody-dark"
       ],
       "focalLengths": [
-        "18mm",
         "25mm"
       ],
       "tags": [
-        "blue hour",
-        "twilight",
-        "exterior",
-        "wide shot"
+        "night",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://shot.cafe/tag/blue+hour",
-      "thumbnail": "",
-      "meta": "ShotCafe · Tag Blue Hour",
+      "url": "https://shot.cafe/tag/night#life-is-beautiful-1997/life-is-beautiful-1997-230",
+      "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-230.jpg",
+      "meta": "ShotCafe · Tag Night",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-eyecandy-pullout",
-      "title": "Eyecandy — Pull Out Reveal & Isolation",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Movimento Camera",
-      "mediaType": "gif",
+      "id": "sc-342",
+      "title": "One Flew Over the Cuckoo's Nest (1975) — Night",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
       "shotTypes": [
         "wide-shot",
-        "high-angle"
+        "silhouette"
       ],
-      "cameraMoves": [
-        "pull-out",
-        "tilt"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "fog",
-        "blue-hour"
+        "blue-hour",
+        "night-neon",
+        "moody-dark"
       ],
       "focalLengths": [
-        "18mm",
         "25mm"
       ],
       "tags": [
-        "pull out",
-        "reveal",
-        "wide shot",
-        "camera movement"
+        "night",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://eyecannndy.com/technique/pull-out",
-      "thumbnail": "",
-      "meta": "Eyecandy · Tecnica Pull Out",
+      "url": "https://shot.cafe/tag/night#one-flew-over-the-cuckoo-s-nest-1975/one-flew-over-the-cuckoo-s-nest-1975-342",
+      "thumbnail": "https://shot.cafe/images/t/one-flew-over-the-cuckoo-s-nest-1975-342.jpg",
+      "meta": "ShotCafe · Tag Night",
       "addedAt": "2026-12-04"
     },
     {
-      "id": "seed-shotcafe-highangle",
-      "title": "ShotCafe — High Angle & Overhead Perspective",
+      "id": "sc-387",
+      "title": "The Green Mile (1999) — Night",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot",
+        "silhouette"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "blue-hour",
+        "night-neon",
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "night",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/night#the-green-mile-1999/the-green-mile-1999-387",
+      "thumbnail": "https://shot.cafe/images/t/the-green-mile-1999-387.jpg",
+      "meta": "ShotCafe · Tag Night",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-608",
+      "title": "Fight Club (1999) — Stairs",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
         "high-angle",
-        "wide-shot"
+        "frame-in-frame"
       ],
-      "cameraMoves": [
-        "drone-aerial"
-      ],
+      "cameraMoves": [],
       "lighting": [
-        "natural-light",
-        "fog"
+        "moody-dark"
       ],
       "focalLengths": [
         "18mm"
       ],
       "tags": [
-        "high angle",
-        "overhead",
-        "18mm",
-        "wide"
+        "stairs",
+        "shotcafe",
+        "movie still"
       ],
-      "url": "https://shot.cafe/tag/high+angle",
-      "thumbnail": "",
-      "meta": "ShotCafe · Tag High Angle",
+      "url": "https://shot.cafe/tag/stairs#fight-club-1999/fight-club-1999-608",
+      "thumbnail": "https://shot.cafe/images/t/fight-club-1999-608.jpg",
+      "meta": "ShotCafe · Tag Stairs",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-845",
+      "title": "Synecdoche, New York (2012) — Stairs",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "high-angle",
+        "frame-in-frame"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "stairs",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/stairs#synecdoche-new-york-2012/synecdoche-new-york-2012-845",
+      "thumbnail": "https://shot.cafe/images/t/synecdoche-new-york-2012-845.jpg",
+      "meta": "ShotCafe · Tag Stairs",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "sc-1050",
+      "title": "Bronson (2008) — Stairs",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "high-angle",
+        "frame-in-frame"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "stairs",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/stairs#bronson-2008/bronson-2008-1050",
+      "thumbnail": "https://shot.cafe/images/t/bronson-2008-1050.jpg",
+      "meta": "ShotCafe · Tag Stairs",
       "addedAt": "2026-12-04"
     }
   ]

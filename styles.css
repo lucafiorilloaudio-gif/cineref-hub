@@ -636,9 +636,17 @@ button {
 .card-media {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: #0D0F12;
+  background: linear-gradient(110deg, #16191E 8%, #20242C 18%, #16191E 33%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
   overflow: hidden;
   cursor: pointer;
+}
+
+@keyframes shimmer {
+  to {
+    background-position-x: -200%;
+  }
 }
 
 .card-thumb {
