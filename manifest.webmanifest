@@ -1,0 +1,17 @@
+{
+  "name": "CineRef Hub",
+  "short_name": "CineRef",
+  "description": "Dashboard mobile-first per cercare e salvare riferimenti visivi cinematografici sul set.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#121417",
+  "theme_color": "#121417",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
