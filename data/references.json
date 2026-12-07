@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:59:56Z",
+  "updatedAt": "2026-12-07T07:33:36Z",
   "counts": {
     "total": 101,
     "shotcafe": 33,
@@ -36,7 +36,7 @@
       "url": "https://shot.cafe/tag/fog#synecdoche-new-york-2012/synecdoche-new-york-2012-846",
       "thumbnail": "https://shot.cafe/images/t/synecdoche-new-york-2012-846.jpg",
       "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-dolly-zoom",
@@ -67,7 +67,357 @@
       "url": "https://eyecannndy.com/technique/dolly-zoom",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/16/Daniel_Iglesias_Jr._-_Dolly_Zoom/4af236d0ea8cfe2d3ec6b0addd37d0e0.gif",
       "meta": "Eyecandy · Dolly Zoom",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "fg-163992",
+      "title": "Our Time (2018)",
+      "source": "FilmGrab",
+      "sourceId": "filmgrab",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "2.39:1",
+        "adrian durazo",
+        "carlos reygadas",
+        "denmark",
+        "film still"
+      ],
+      "url": "https://film-grab.com/2026/12/06/our-time/",
+      "thumbnail": "https://film-grab.com/wp-content/uploads/2024/08/Our-Time-01.jpg",
+      "meta": "2018 · 2.39:1 · Adrian Durazo · Carlos Reygadas",
+      "addedAt": "2026-12-06"
+    },
+    {
+      "id": "vm-1231622682",
+      "title": "shiritori",
+      "source": "Vimeo Staff Picks",
+      "sourceId": "vimeo",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "staff picks",
+        "short film"
+      ],
+      "url": "https://vimeo.com/1231622682",
+      "thumbnail": "https://i.vimeocdn.com/video/2206835087-a83f89276c3a8819dd9ed7ccf212b11c1278dc7a8208b87fe01c621bb7f399e1-d_640?region=us",
+      "meta": "Hitoshi Morita · 2:09 · Staff Picks",
+      "addedAt": "2026-09-30"
+    },
+    {
+      "id": "nw-0-in-motion-back-room-beatitudes",
+      "title": "In Motion: Back Room Beatitudes",
+      "source": "NOWNESS",
+      "sourceId": "nowness",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "night-neon",
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "music and dance",
+        "nowness",
+        "editorial film"
+      ],
+      "url": "https://www.nowness.com/films/back-room-beatitudes-jordan-robson-haider-ackermann/",
+      "thumbnail": "https://www.nowness.com/media/xerh0sdm/back-room-beatitudes-still-9.png",
+      "meta": "Nowness.com · Music and Dance",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "bh-258493573",
+      "title": "Botanical in UV Light",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/258493573/Botanical-in-UV-Light",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/161903258493573.Y3JvcCwxMTk5LDkzOCwwLDA.jpg",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "sc-2289",
+      "title": "Psycho (1998) — Fog",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Luce & Atmosfera",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "fog",
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "fog",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/fog#psycho-1998/psycho-1998-2289",
+      "thumbnail": "https://shot.cafe/images/t/psycho-1998-2289.jpg",
+      "meta": "ShotCafe · Tag Fog",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "ec-aerial",
+      "title": "Aerial / Drone — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Movimento Camera",
+      "mediaType": "gif",
+      "shotTypes": [
+        "wide-shot",
+        "high-angle"
+      ],
+      "cameraMoves": [
+        "drone-aerial"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "aerial / drone",
+        "eyecandy",
+        "technique",
+        "gif"
+      ],
+      "url": "https://eyecannndy.com/technique/aerial",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Apr-06-202302-15-26/fca9cc1c76ff974ccb672b754dbfabd6.gif",
+      "meta": "Eyecandy · Aerial / Drone",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "fg-155338",
+      "title": "Secret Beyond The Door (1947)",
+      "source": "FilmGrab",
+      "sourceId": "filmgrab",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "35-50mm"
+      ],
+      "tags": [
+        "1.37:1",
+        "fritz lang",
+        "max parker",
+        "stanley cortez",
+        "film still"
+      ],
+      "url": "https://film-grab.com/2026/12/05/secret-beyond-the-door/",
+      "thumbnail": "https://film-grab.com/wp-content/uploads/2023/12/Secret-Beyond-the-Door52.jpg",
+      "meta": "1947 · 1.37:1 · Fritz Lang · Max Parker",
+      "addedAt": "2026-12-05"
+    },
+    {
+      "id": "vm-1251159804",
+      "title": "Callback",
+      "source": "Vimeo Staff Picks",
+      "sourceId": "vimeo",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "extreme-close-up"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "staff picks",
+        "short film"
+      ],
+      "url": "https://vimeo.com/1251159804",
+      "thumbnail": "https://i.vimeocdn.com/video/2231957309-3927170661109190f5871293585e25056a85db9b0b03920d7387d500c1030c47-d_640?region=us",
+      "meta": "Matthew Puccini · 16:09 · Staff Picks",
+      "addedAt": "2026-11-29"
+    },
+    {
+      "id": "nw-1-takuya-nakamura-a-live-performan",
+      "title": "Takuya Nakamura - A Live Performance",
+      "source": "NOWNESS",
+      "sourceId": "nowness",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tilt"
+      ],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "music and dance",
+        "nowness",
+        "editorial film"
+      ],
+      "url": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
+      "thumbnail": "https://www.nowness.com/media/gnefoelk/screenshot-2026-12-01-at-183005.png",
+      "meta": "Nowness.com · Music and Dance",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "bh-259314075",
+      "title": "Digital Architecture Residency Webdesign & Poster",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "frame-in-frame"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "18mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/259314075/Digital-Architecture-Residency-Webdesign-Poster",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/d2e9d6259314075.Y3JvcCwxMjg2LDEwMDYsNTcsMA.jpg",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "sc-3026",
+      "title": "Amelie (2001) — Fog",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Luce & Atmosfera",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "fog",
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "fog",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/fog#amelie-2001/amelie-2001-3026",
+      "thumbnail": "https://shot.cafe/images/t/amelie-2001-3026.jpg",
+      "meta": "ShotCafe · Tag Fog",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "ec-dolly-shot",
+      "title": "Dolly Shot (Push In / Pull Out) — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Movimento Camera",
+      "mediaType": "gif",
+      "shotTypes": [
+        "wide-shot",
+        "medium-shot"
+      ],
+      "cameraMoves": [
+        "push-in",
+        "pull-out"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "dolly shot (push in / pull out)",
+        "eyecandy",
+        "technique",
+        "gif"
+      ],
+      "url": "https://eyecannndy.com/technique/dolly-shot",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/22/1d7f5c45e284d88a9dcaeb1ec92ab664.gif",
+      "meta": "Eyecandy · Dolly Shot (Push In / Pull Out)",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-164129",
@@ -99,8 +449,8 @@
       "addedAt": "2026-12-03"
     },
     {
-      "id": "vm-1251696046",
-      "title": "À toi les oreilles (2024)",
+      "id": "vm-1251935598",
+      "title": "Living with a Visionary - 2026 Sundance Winner",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -121,55 +471,54 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1251696046",
-      "thumbnail": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_640?region=us",
-      "meta": "SPIRA · 13:21 · Staff Picks",
-      "addedAt": "2026-12-01"
+      "url": "https://vimeo.com/1251935598",
+      "thumbnail": "https://i.vimeocdn.com/video/2233739686-c849610cfb7b711ce99b03326234984cae2db9c5b890bc7f158012e3e5aebdf8-d_640?region=us",
+      "meta": "stephen p. neary · 15:01 · Staff Picks",
+      "addedAt": "2026-12-02"
     },
     {
-      "id": "nw-0-in-motion-back-room-beatitudes",
-      "title": "In Motion: Back Room Beatitudes",
+      "id": "nw-2-raw-materials-nidal",
+      "title": "Raw Materials: Nidal",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "frame-in-frame"
       ],
       "cameraMoves": [
-        "tracking-shot"
+        "tracking-shot",
+        "handheld"
       ],
       "lighting": [
-        "night-neon",
         "moody-dark"
       ],
       "focalLengths": [
-        "25mm"
+        "18mm"
       ],
       "tags": [
-        "music and dance",
+        "art and design",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/back-room-beatitudes-jordan-robson-haider-ackermann/",
-      "thumbnail": "https://www.nowness.com/media/xerh0sdm/back-room-beatitudes-still-9.png",
-      "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-04"
+      "url": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
+      "thumbnail": "https://www.nowness.com/media/ipoegqln/nidal_still_002.png",
+      "meta": "Nowness.com · Art and Design",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "bh-259325737",
-      "title": "Armadin Brand Identity & Website Design",
+      "id": "bh-259341963",
+      "title": "Liquid Characters | Black & Blue",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot",
-        "extreme-close-up"
+        "close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "night-neon"
+        "natural-light"
       ],
       "focalLengths": [
         "25mm"
@@ -179,69 +528,70 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259325737/Armadin-Brand-Identity-Website-Design",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/3de98c259325737.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.jpg",
+      "url": "https://www.behance.net/gallery/259341963/Liquid-Characters-Black-Blue",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f5770e259341963.Y3JvcCwyODAwLDIxOTAsMCw4ODc.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-2289",
-      "title": "Psycho (1998) — Fog",
+      "id": "sc-689",
+      "title": "The Place Beyond The Pines (2012) — Forest",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot"
+        "wide-shot",
+        "frame-in-frame"
       ],
       "cameraMoves": [],
       "lighting": [
-        "fog",
-        "moody-dark"
+        "forest",
+        "natural-light"
       ],
       "focalLengths": [
+        "18mm",
         "25mm"
       ],
       "tags": [
-        "fog",
+        "forest",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/fog#psycho-1998/psycho-1998-2289",
-      "thumbnail": "https://shot.cafe/images/t/psycho-1998-2289.jpg",
-      "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/forest#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-689",
+      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-689.jpg",
+      "meta": "ShotCafe · Tag Forest",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-aerial",
-      "title": "Aerial / Drone — Tecnica Visiva",
+      "id": "ec-tracking",
+      "title": "Tracking Shot — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot",
-        "high-angle"
+        "medium-shot"
       ],
       "cameraMoves": [
-        "drone-aerial"
+        "tracking-shot"
       ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "18mm"
+        "25mm"
       ],
       "tags": [
-        "aerial / drone",
+        "tracking shot",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/aerial",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/Apr-06-202302-15-26/fca9cc1c76ff974ccb672b754dbfabd6.gif",
-      "meta": "Eyecandy · Aerial / Drone",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/tracking",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/06/5/543592f73da7a58e41bac9a999b92878.gif",
+      "meta": "Eyecandy · Tracking Shot",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-155046",
@@ -272,8 +622,8 @@
       "addedAt": "2026-11-30"
     },
     {
-      "id": "vm-1251419611",
-      "title": "BLONDI",
+      "id": "vm-1251696046",
+      "title": "À toi les oreilles (2024)",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -294,14 +644,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1251419611",
-      "thumbnail": "https://i.vimeocdn.com/video/2232283717-217dd7959696ad948935894f6c19d3c604537e8443441fbc6296b6913884c68c-d_640?region=us",
-      "meta": "Jack Salvadori · 19:07 · Staff Picks",
-      "addedAt": "2026-11-30"
+      "url": "https://vimeo.com/1251696046",
+      "thumbnail": "https://i.vimeocdn.com/video/2232631551-81236c17802ae57832bebec15deb58456c528ed6adcf23792e98d5e54a46c9eb-d_640?region=us",
+      "meta": "SPIRA · 13:21 · Staff Picks",
+      "addedAt": "2026-12-01"
     },
     {
-      "id": "nw-1-takuya-nakamura-a-live-performan",
-      "title": "Takuya Nakamura - A Live Performance",
+      "id": "nw-3-8-performance-artists-performing",
+      "title": "8 Performance Artists performing 80 Seconds for Marina Abramovic’s 80th Birthday",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -310,7 +660,7 @@
         "wide-shot"
       ],
       "cameraMoves": [
-        "tilt"
+        "tracking-shot"
       ],
       "lighting": [
         "moody-dark"
@@ -319,18 +669,18 @@
         "25mm"
       ],
       "tags": [
-        "music and dance",
+        "art and design",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
-      "thumbnail": "https://www.nowness.com/media/gnefoelk/screenshot-2026-12-01-at-183005.png",
-      "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-04"
+      "url": "https://www.nowness.com/films/8-performance-artists-80-seconds-marina-abramovic-80th-birthday/",
+      "thumbnail": "https://www.nowness.com/media/nhppld3p/kira_3.png",
+      "meta": "Nowness.com · Art and Design",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "bh-257799741",
-      "title": "Freehand Type",
+      "id": "bh-257327455",
+      "title": "Tabbbb",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -350,53 +700,54 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/257799741/Freehand-Type",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/b48953257799741.Y3JvcCwxNzY2LDEzODIsMTE4LDA.png",
+      "url": "https://www.behance.net/gallery/257327455/Tabbbb",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/9bc9d3257327455.Y3JvcCwyNDcyLDE5MzQsMTUzLDEyOA.png",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-3026",
-      "title": "Amelie (2001) — Fog",
+      "id": "sc-1609",
+      "title": "True Grit (2007) — Forest",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot"
+        "wide-shot",
+        "frame-in-frame"
       ],
       "cameraMoves": [],
       "lighting": [
-        "fog",
-        "moody-dark"
+        "forest",
+        "natural-light"
       ],
       "focalLengths": [
+        "18mm",
         "25mm"
       ],
       "tags": [
-        "fog",
+        "forest",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/fog#amelie-2001/amelie-2001-3026",
-      "thumbnail": "https://shot.cafe/images/t/amelie-2001-3026.jpg",
-      "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1609",
+      "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1609.jpg",
+      "meta": "ShotCafe · Tag Forest",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-dolly-shot",
-      "title": "Dolly Shot (Push In / Pull Out) — Tecnica Visiva",
+      "id": "ec-parallax",
+      "title": "Parallax — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "wide-shot",
-        "medium-shot"
+        "frame-in-frame"
       ],
       "cameraMoves": [
-        "push-in",
-        "pull-out"
+        "parallax",
+        "tracking-shot"
       ],
       "lighting": [
         "natural-light"
@@ -405,15 +756,15 @@
         "25mm"
       ],
       "tags": [
-        "dolly shot (push in / pull out)",
+        "parallax",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/dolly-shot",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/30/tumblr_52454ad7a132718edaf7968e70ad5486_b19ba11f_540/352f0cc0dea3a240023869c6a3cc7655.gif",
-      "meta": "Eyecandy · Dolly Shot (Push In / Pull Out)",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/parallax",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/ULTIMATE_SINATRA_-_FRANK_SINATRAS_100th_BIRTHDAY_2.5D_PARALLAX_t4k2owz/f6703ade50077ff4fa92ab65b6f9a42b.gif",
+      "meta": "Eyecandy · Parallax",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-155386",
@@ -445,8 +796,8 @@
       "addedAt": "2026-11-29"
     },
     {
-      "id": "vm-1250129678",
-      "title": "Dream Creep",
+      "id": "vm-1251419611",
+      "title": "BLONDI",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -458,82 +809,80 @@
         "tracking-shot"
       ],
       "lighting": [
-        "night-neon"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "staff picks",
-        "short film",
-        "dreams",
-        "earhole"
-      ],
-      "url": "https://vimeo.com/1250129678",
-      "thumbnail": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_640?region=us",
-      "meta": "Carlos A.F. Lopez · 12:40 · Staff Picks",
-      "addedAt": "2026-11-25"
-    },
-    {
-      "id": "nw-2-raw-materials-nidal",
-      "title": "Raw Materials: Nidal",
-      "source": "NOWNESS",
-      "sourceId": "nowness",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "frame-in-frame"
-      ],
-      "cameraMoves": [
-        "tracking-shot",
-        "handheld"
-      ],
-      "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "18mm"
-      ],
-      "tags": [
-        "art and design",
-        "nowness",
-        "editorial film"
-      ],
-      "url": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
-      "thumbnail": "https://www.nowness.com/media/ipoegqln/nidal_still_002.png",
-      "meta": "Nowness.com · Art and Design",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "bh-259351683",
-      "title": "VESPER.",
-      "source": "Behance",
-      "sourceId": "behance",
-      "category": "Moodboard & Lookbook",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
         "natural-light"
       ],
       "focalLengths": [
         "25mm"
       ],
       "tags": [
+        "staff picks",
+        "short film"
+      ],
+      "url": "https://vimeo.com/1251419611",
+      "thumbnail": "https://i.vimeocdn.com/video/2232283717-217dd7959696ad948935894f6c19d3c604537e8443441fbc6296b6913884c68c-d_640?region=us",
+      "meta": "Jack Salvadori · 19:07 · Staff Picks",
+      "addedAt": "2026-11-30"
+    },
+    {
+      "id": "nw-4-nowness-shorts-yo-yo",
+      "title": "NOWNESS Shorts: Yo-Yo",
+      "source": "NOWNESS",
+      "sourceId": "nowness",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "culture and lifestyles",
+        "nowness",
+        "editorial film"
+      ],
+      "url": "https://www.nowness.com/films/yo-yo-mohammadreza-mayghani/",
+      "thumbnail": "https://www.nowness.com/media/ot0dy4kn/yoyo-still-4.png",
+      "meta": "Nowness.com · Culture and Lifestyles",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "bh-259027993",
+      "title": "Seasoned Directors",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "close-up"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm",
+        "35-50mm"
+      ],
+      "tags": [
         "behance",
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259351683/VESPER",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f45558259351683.Y3JvcCwyMjI5LDE3NDQsNTUsMA.png",
+      "url": "https://www.behance.net/gallery/259027993/Seasoned-Directors",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/3bd3f0259027993.Y3JvcCwxMTIyLDg3OCwxNjMsMA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-689",
-      "title": "The Place Beyond The Pines (2012) — Forest",
+      "id": "sc-1624",
+      "title": "True Grit (2007) — Forest",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
@@ -556,14 +905,14 @@
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/forest#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-689",
-      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-689.jpg",
+      "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1624",
+      "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1624.jpg",
       "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-tracking",
-      "title": "Tracking Shot — Tecnica Visiva",
+      "id": "ec-whip-pan",
+      "title": "Whip Pan — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
@@ -572,7 +921,7 @@
         "medium-shot"
       ],
       "cameraMoves": [
-        "tracking-shot"
+        "whip-pan"
       ],
       "lighting": [
         "natural-light"
@@ -581,15 +930,15 @@
         "25mm"
       ],
       "tags": [
-        "tracking shot",
+        "whip pan",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/tracking",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/0907_v4FoEKk/8bb9fffc928718e09e8d16d32c493dfd.gif",
-      "meta": "Eyecandy · Tracking Shot",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/whip-pan",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/Mar-28-202319-12-01/9e5f08cd59aa84d83ba0168d1a7f5dfc.gif",
+      "meta": "Eyecandy · Whip Pan",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-157966",
@@ -624,8 +973,8 @@
       "addedAt": "2026-11-28"
     },
     {
-      "id": "vm-1248048594",
-      "title": "FOLLOWING",
+      "id": "vm-1250129678",
+      "title": "Dream Creep",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -637,23 +986,25 @@
         "tracking-shot"
       ],
       "lighting": [
-        "natural-light"
+        "night-neon"
       ],
       "focalLengths": [
         "25mm"
       ],
       "tags": [
         "staff picks",
-        "short film"
+        "short film",
+        "dreams",
+        "earhole"
       ],
-      "url": "https://vimeo.com/1248048594",
-      "thumbnail": "https://i.vimeocdn.com/video/2231897327-0e9d787914d68bf6f9519e6bfa98b98e76e4bed43462f8f2603105724ec75c20-d_640?region=us",
-      "meta": "Foxy Muskrat/Briana Pozner · 12:59 · Staff Picks",
-      "addedAt": "2026-11-18"
+      "url": "https://vimeo.com/1250129678",
+      "thumbnail": "https://i.vimeocdn.com/video/2232414063-c9a305724f47f335f1f3e6fd0fe4da40d01e35801e8b6e5ad2cf9ce562e6d6f7-d_640?region=us",
+      "meta": "Carlos A.F. Lopez · 12:40 · Staff Picks",
+      "addedAt": "2026-11-25"
     },
     {
-      "id": "nw-3-8-performance-artists-performing",
-      "title": "8 Performance Artists performing 80 Seconds for Marina Abramovic’s 80th Birthday",
+      "id": "nw-5-ning-n-p-jaro-en-el-cielo",
+      "title": "Ningún Pájaro en el Cielo",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -671,18 +1022,18 @@
         "25mm"
       ],
       "tags": [
-        "art and design",
+        "culture and lifestyles",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/8-performance-artists-80-seconds-marina-abramovic-80th-birthday/",
-      "thumbnail": "https://www.nowness.com/media/nhppld3p/kira_3.png",
-      "meta": "Nowness.com · Art and Design",
-      "addedAt": "2026-12-04"
+      "url": "https://www.nowness.com/films/ningun-pajaro-en-el-cielo-cayetano-garcia-sahurie/",
+      "thumbnail": "https://www.nowness.com/media/4nrlmgd3/npeelc_still-4.png",
+      "meta": "Nowness.com · Culture and Lifestyles",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "bh-259399659",
-      "title": "SargaCycle",
+      "id": "bh-259433785",
+      "title": "Lyon Festival of lights",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -690,9 +1041,7 @@
       "shotTypes": [
         "wide-shot"
       ],
-      "cameraMoves": [
-        "tilt"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
@@ -704,54 +1053,53 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259399659/SargaCycle",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/2766e3259399659.Y3JvcCwxMjEyLDk0OCwwLDA.png",
+      "url": "https://www.behance.net/gallery/259433785/Lyon-Festival-of-lights",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/fb833b259433785.Y3JvcCwyNTU2LDIwMDAsMzQ4LDA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-1609",
-      "title": "True Grit (2007) — Forest",
+      "id": "sc-712",
+      "title": "The Place Beyond The Pines (2012) — Silhouette",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
-      "category": "Luce & Atmosfera",
+      "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot",
-        "frame-in-frame"
+        "silhouette",
+        "wide-shot"
       ],
       "cameraMoves": [],
       "lighting": [
-        "forest",
-        "natural-light"
+        "backlight",
+        "moody-dark"
       ],
       "focalLengths": [
-        "18mm",
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "forest",
+        "silhouette",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1609",
-      "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1609.jpg",
-      "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/silhouette#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-712",
+      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-712.jpg",
+      "meta": "ShotCafe · Tag Silhouette",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-parallax",
-      "title": "Parallax — Tecnica Visiva",
+      "id": "ec-tilt",
+      "title": "Tilt — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "frame-in-frame"
+        "low-angle",
+        "high-angle"
       ],
       "cameraMoves": [
-        "parallax",
-        "tracking-shot"
+        "tilt"
       ],
       "lighting": [
         "natural-light"
@@ -760,15 +1108,15 @@
         "25mm"
       ],
       "tags": [
-        "parallax",
+        "tilt",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/parallax",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Mar-27-202314-52-29/9955f0a790a0b9b3fa49224be5cb0236.gif",
-      "meta": "Eyecandy · Parallax",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/tilt",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/24/adidas_originals___original_is_never_finished___chapter_3_Original_P1X0to6/175d7910a4748d810688814f240904a0.gif",
+      "meta": "Eyecandy · Tilt",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-154017",
@@ -798,6 +1146,180 @@
       "thumbnail": "https://film-grab.com/wp-content/uploads/2023/11/Catherine-Called-Birdy-27.jpg",
       "meta": "2022 · 1.85:1 · Julian Day · Kave Quinn",
       "addedAt": "2026-11-27"
+    },
+    {
+      "id": "vm-1248048594",
+      "title": "FOLLOWING",
+      "source": "Vimeo Staff Picks",
+      "sourceId": "vimeo",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tracking-shot"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "staff picks",
+        "short film"
+      ],
+      "url": "https://vimeo.com/1248048594",
+      "thumbnail": "https://i.vimeocdn.com/video/2231897327-0e9d787914d68bf6f9519e6bfa98b98e76e4bed43462f8f2603105724ec75c20-d_640?region=us",
+      "meta": "Foxy Muskrat/Briana Pozner · 12:59 · Staff Picks",
+      "addedAt": "2026-11-18"
+    },
+    {
+      "id": "nw-6-top-ten-designers-in-paris",
+      "title": "Top Ten Designers in Paris",
+      "source": "NOWNESS",
+      "sourceId": "nowness",
+      "category": "Cortometraggi & Video",
+      "mediaType": "video",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [
+        "tilt",
+        "drone-aerial"
+      ],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "fashion and beauty",
+        "nowness",
+        "editorial film"
+      ],
+      "url": "https://www.nowness.com/films/top-ten-designers-in-paris-1980/",
+      "thumbnail": "https://www.nowness.com/media/qv3jgwqe/top-ten-designers-in-paris-still-2.png",
+      "meta": "Nowness.com · Fashion and Beauty",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "bh-253894793",
+      "title": "MELTING POINT - NOVEMBRE",
+      "source": "Behance",
+      "sourceId": "behance",
+      "category": "Moodboard & Lookbook",
+      "mediaType": "still",
+      "shotTypes": [
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "behance",
+        "visual design",
+        "lookbook"
+      ],
+      "url": "https://www.behance.net/gallery/253894793/MELTING-POINT-NOVEMBRE",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/05c610253894793.Y3JvcCwyODAwLDIxOTAsMCwxNTI.jpg",
+      "meta": "Behance · Featured Project",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "sc-1056",
+      "title": "Bronson (2008) — Silhouette",
+      "source": "ShotCafe",
+      "sourceId": "shotcafe",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "silhouette",
+        "wide-shot"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "backlight",
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "35-50mm"
+      ],
+      "tags": [
+        "silhouette",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/silhouette#bronson-2008/bronson-2008-1056",
+      "thumbnail": "https://shot.cafe/images/t/bronson-2008-1056.jpg",
+      "meta": "ShotCafe · Tag Silhouette",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "ec-shaky-cam",
+      "title": "Handheld / Shaky Cam — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Movimento Camera",
+      "mediaType": "gif",
+      "shotTypes": [
+        "close-up",
+        "pov"
+      ],
+      "cameraMoves": [
+        "handheld"
+      ],
+      "lighting": [
+        "natural-light"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "handheld / shaky cam",
+        "eyecandy",
+        "technique",
+        "gif"
+      ],
+      "url": "https://eyecannndy.com/technique/shaky-cam",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/14/Joost_Ski_Aggu__Otto_Waalkes_-_Friesenjung_Official_Video_SNzPEtp/e052cc8038b2ce134807dec8a42f5473.gif",
+      "meta": "Eyecandy · Handheld / Shaky Cam",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "fg-158005",
+      "title": "One-Eyed Jacks (1961)",
+      "source": "FilmGrab",
+      "sourceId": "filmgrab",
+      "category": "Inquadratura",
+      "mediaType": "still",
+      "shotTypes": [
+        "extreme-close-up"
+      ],
+      "cameraMoves": [],
+      "lighting": [
+        "moody-dark"
+      ],
+      "focalLengths": [
+        "25mm"
+      ],
+      "tags": [
+        "1.85:1",
+        "charles lang",
+        "hal pereira",
+        "j. mcmillan johnson",
+        "film still"
+      ],
+      "url": "https://film-grab.com/2026/11/26/one-eyed-jacks/",
+      "thumbnail": "https://film-grab.com/wp-content/uploads/2024/04/One-Eyed-Jacks-41.jpg",
+      "meta": "1961 · 1.85:1 · Charles Lang · Hal Pereira",
+      "addedAt": "2026-11-26"
     },
     {
       "id": "vm-1251542905",
@@ -830,220 +1352,48 @@
       "addedAt": "2026-11-30"
     },
     {
-      "id": "nw-4-nowness-shorts-yo-yo",
-      "title": "NOWNESS Shorts: Yo-Yo",
+      "id": "nw-7-monarchy-x-dita-von-teese",
+      "title": "Monarchy x Dita Von Teese",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "frame-in-frame"
       ],
       "cameraMoves": [
         "tracking-shot"
       ],
       "lighting": [
-        "moody-dark"
+        "forest"
       ],
       "focalLengths": [
         "25mm"
       ],
       "tags": [
-        "culture and lifestyles",
+        "music and dance",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/yo-yo-mohammadreza-mayghani/",
-      "thumbnail": "https://www.nowness.com/media/ot0dy4kn/yoyo-still-4.png",
-      "meta": "Nowness.com · Culture and Lifestyles",
-      "addedAt": "2026-12-04"
+      "url": "https://www.nowness.com/films/monarchy-x-dita-von-teese/",
+      "thumbnail": "https://www.nowness.com/media/ns2h0nsa/os7lc1htqjsqqflihd5a_1d0815f7-7895-4e8d-b762-239e683cf8d3.jpg",
+      "meta": "Nowness.com · Music and Dance",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "bh-249222005",
-      "title": "BENEATH",
+      "id": "bh-259325737",
+      "title": "Armadin Brand Identity & Website Design",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "behance",
-        "visual design",
-        "lookbook"
-      ],
-      "url": "https://www.behance.net/gallery/249222005/BENEATH",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/663872249222005.Y3JvcCwxOTE3LDE1MDAsMCww.jpg",
-      "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "sc-1624",
-      "title": "True Grit (2007) — Forest",
-      "source": "ShotCafe",
-      "sourceId": "shotcafe",
-      "category": "Luce & Atmosfera",
-      "mediaType": "still",
-      "shotTypes": [
         "wide-shot",
-        "frame-in-frame"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "forest",
-        "natural-light"
-      ],
-      "focalLengths": [
-        "18mm",
-        "25mm"
-      ],
-      "tags": [
-        "forest",
-        "shotcafe",
-        "movie still"
-      ],
-      "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1624",
-      "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1624.jpg",
-      "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "ec-whip-pan",
-      "title": "Whip Pan — Tecnica Visiva",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Movimento Camera",
-      "mediaType": "gif",
-      "shotTypes": [
-        "medium-shot"
-      ],
-      "cameraMoves": [
-        "whip-pan"
-      ],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "whip pan",
-        "eyecandy",
-        "technique",
-        "gif"
-      ],
-      "url": "https://eyecannndy.com/technique/whip-pan",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/Mar-28-202319-12-01/9e5f08cd59aa84d83ba0168d1a7f5dfc.gif",
-      "meta": "Eyecandy · Whip Pan",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "fg-158005",
-      "title": "One-Eyed Jacks (1961)",
-      "source": "FilmGrab",
-      "sourceId": "filmgrab",
-      "category": "Inquadratura",
-      "mediaType": "still",
-      "shotTypes": [
         "extreme-close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "1.85:1",
-        "charles lang",
-        "hal pereira",
-        "j. mcmillan johnson",
-        "film still"
-      ],
-      "url": "https://film-grab.com/2026/11/26/one-eyed-jacks/",
-      "thumbnail": "https://film-grab.com/wp-content/uploads/2024/04/One-Eyed-Jacks-41.jpg",
-      "meta": "1961 · 1.85:1 · Charles Lang · Hal Pereira",
-      "addedAt": "2026-11-26"
-    },
-    {
-      "id": "vm-1245566075",
-      "title": "We Were Here",
-      "source": "Vimeo Staff Picks",
-      "sourceId": "vimeo",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tracking-shot"
-      ],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "staff picks",
-        "short film"
-      ],
-      "url": "https://vimeo.com/1245566075",
-      "thumbnail": "https://i.vimeocdn.com/video/2224726418-2a38e5327f00fcf1bcc7988b555b41c57c34602da08181b00224985e2c7527d2-d_640?region=us",
-      "meta": "The New Yorker · 11:09 · Staff Picks",
-      "addedAt": "2026-11-10"
-    },
-    {
-      "id": "nw-5-ning-n-p-jaro-en-el-cielo",
-      "title": "Ningún Pájaro en el Cielo",
-      "source": "NOWNESS",
-      "sourceId": "nowness",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tracking-shot"
-      ],
-      "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "culture and lifestyles",
-        "nowness",
-        "editorial film"
-      ],
-      "url": "https://www.nowness.com/films/ningun-pajaro-en-el-cielo-cayetano-garcia-sahurie/",
-      "thumbnail": "https://www.nowness.com/media/4nrlmgd3/npeelc_still-4.png",
-      "meta": "Nowness.com · Culture and Lifestyles",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "bh-259280815",
-      "title": "kwanghoshin oil painting 2026-12-01",
-      "source": "Behance",
-      "sourceId": "behance",
-      "category": "Moodboard & Lookbook",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "natural-light"
+        "night-neon"
       ],
       "focalLengths": [
         "25mm"
@@ -1053,14 +1403,14 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259280815/kwanghoshin-oil-painting-2026-12-01",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/27dc88259280815.Y3JvcCwzMTgyLDI0ODgsMCw4ODI.jpg",
+      "url": "https://www.behance.net/gallery/259325737/Armadin-Brand-Identity-Website-Design",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/3de98c259325737.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-712",
-      "title": "The Place Beyond The Pines (2012) — Silhouette",
+      "id": "sc-1524",
+      "title": "Punch-Drunk Love (1999) — Silhouette",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Inquadratura",
@@ -1082,41 +1432,39 @@
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/silhouette#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-712",
-      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-712.jpg",
+      "url": "https://shot.cafe/tag/silhouette#punch-drunk-love-1999/punch-drunk-love-1999-1524",
+      "thumbnail": "https://shot.cafe/images/t/punch-drunk-love-1999-1524.png",
       "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-tilt",
-      "title": "Tilt — Tecnica Visiva",
+      "id": "ec-over-the-shoulder",
+      "title": "Over the Shoulder — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Movimento Camera",
+      "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "low-angle",
-        "high-angle"
+        "over-the-shoulder",
+        "medium-shot"
       ],
-      "cameraMoves": [
-        "tilt"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "tilt",
+        "over the shoulder",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/tilt",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/03/Apr-17-202323-41-51/e6e1c998d542a42042e21e654481cfa2.gif",
-      "meta": "Eyecandy · Tilt",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/over-the-shoulder",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/29/tumblr_a016c57194c01e4c4c782ae6bbaacf38_01520ecf_500/8766e8f07748ebb985f5d29fa37bfa62.gif",
+      "meta": "Eyecandy · Over the Shoulder",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-155934",
@@ -1148,8 +1496,8 @@
       "addedAt": "2026-11-25"
     },
     {
-      "id": "vm-1250654901",
-      "title": "Todos los futuros",
+      "id": "vm-1245566075",
+      "title": "We Were Here",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -1170,44 +1518,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1250654901",
-      "thumbnail": "https://i.vimeocdn.com/video/2232176232-f9b0c93dac160749ddff43a3f781b2cec09dc377069a868333c377548a50626f-d_640?region=us",
-      "meta": "Autour de Minuit · 11:58 · Staff Picks",
-      "addedAt": "2026-11-27"
+      "url": "https://vimeo.com/1245566075",
+      "thumbnail": "https://i.vimeocdn.com/video/2224726418-2a38e5327f00fcf1bcc7988b555b41c57c34602da08181b00224985e2c7527d2-d_640?region=us",
+      "meta": "The New Yorker · 11:09 · Staff Picks",
+      "addedAt": "2026-11-10"
     },
     {
-      "id": "nw-6-top-ten-designers-in-paris",
-      "title": "Top Ten Designers in Paris",
-      "source": "NOWNESS",
-      "sourceId": "nowness",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tilt",
-        "drone-aerial"
-      ],
-      "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "fashion and beauty",
-        "nowness",
-        "editorial film"
-      ],
-      "url": "https://www.nowness.com/films/top-ten-designers-in-paris-1980/",
-      "thumbnail": "https://www.nowness.com/media/qv3jgwqe/top-ten-designers-in-paris-still-2.png",
-      "meta": "Nowness.com · Fashion and Beauty",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "bh-258550291",
-      "title": "Huxter",
+      "id": "bh-257799741",
+      "title": "Freehand Type",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1227,49 +1545,48 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/258550291/Huxter",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/a68e68258550291.Y3JvcCwxMzUwLDEwNTUsMCwxMw.jpg",
+      "url": "https://www.behance.net/gallery/257799741/Freehand-Type",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/b48953257799741.Y3JvcCwxNzY2LDEzODIsMTE4LDA.png",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-1056",
-      "title": "Bronson (2008) — Silhouette",
+      "id": "sc-572",
+      "title": "Fight Club (1999) — Neon",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
-      "category": "Inquadratura",
+      "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "silhouette",
-        "wide-shot"
+        "medium-shot",
+        "close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "backlight",
+        "night-neon",
         "moody-dark"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "silhouette",
+        "neon",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/silhouette#bronson-2008/bronson-2008-1056",
-      "thumbnail": "https://shot.cafe/images/t/bronson-2008-1056.jpg",
-      "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/neon#fight-club-1999/fight-club-1999-572",
+      "thumbnail": "https://shot.cafe/images/t/fight-club-1999-572.jpg",
+      "meta": "ShotCafe · Tag Neon",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-shaky-cam",
-      "title": "Handheld / Shaky Cam — Tecnica Visiva",
+      "id": "ec-first-person-pov",
+      "title": "First Person POV — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "close-up",
         "pov"
       ],
       "cameraMoves": [
@@ -1279,18 +1596,18 @@
         "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "18mm"
       ],
       "tags": [
-        "handheld / shaky cam",
+        "first person pov",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/shaky-cam",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/03/burberry_x_pop_1080p_2XVvcIR/60c787812b2990c9e7a0fddd35f49d78.gif",
-      "meta": "Eyecandy · Handheld / Shaky Cam",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/first-person-pov",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/15/NikeTake_It_To_The_Next_Level_-_Directors_Cut_HD/0b286e0ef2c27e9e4dd9a5e881039b62.gif",
+      "meta": "Eyecandy · First Person POV",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-160522",
@@ -1322,20 +1639,20 @@
       "addedAt": "2026-11-24"
     },
     {
-      "id": "vm-1235251718",
-      "title": "Dpat - Coda",
+      "id": "vm-1250654901",
+      "title": "Todos los futuros",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "extreme-close-up"
+        "wide-shot"
       ],
       "cameraMoves": [
         "tracking-shot"
       ],
       "lighting": [
-        "backlight"
+        "natural-light"
       ],
       "focalLengths": [
         "25mm"
@@ -1344,43 +1661,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1235251718",
-      "thumbnail": "https://i.vimeocdn.com/video/2211693414-d4f6a51491e0ae33f88bfba729e138f6568c279e0f933a727def91249d9f7ac7-d_640?region=us",
-      "meta": "Adrian Villagomez · 3:58 · Staff Picks",
-      "addedAt": "2026-10-12"
+      "url": "https://vimeo.com/1250654901",
+      "thumbnail": "https://i.vimeocdn.com/video/2232176232-f9b0c93dac160749ddff43a3f781b2cec09dc377069a868333c377548a50626f-d_640?region=us",
+      "meta": "Autour de Minuit · 11:58 · Staff Picks",
+      "addedAt": "2026-11-27"
     },
     {
-      "id": "nw-7-monarchy-x-dita-von-teese",
-      "title": "Monarchy x Dita Von Teese",
-      "source": "NOWNESS",
-      "sourceId": "nowness",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "frame-in-frame"
-      ],
-      "cameraMoves": [
-        "tracking-shot"
-      ],
-      "lighting": [
-        "forest"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "music and dance",
-        "nowness",
-        "editorial film"
-      ],
-      "url": "https://www.nowness.com/films/monarchy-x-dita-von-teese/",
-      "thumbnail": "https://www.nowness.com/media/ns2h0nsa/os7lc1htqjsqqflihd5a_1d0815f7-7895-4e8d-b762-239e683cf8d3.jpg",
-      "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "bh-258909967",
-      "title": "Twilight Border: The Folded Wonderland",
+      "id": "bh-259351683",
+      "title": "VESPER.",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1390,7 +1678,7 @@
       ],
       "cameraMoves": [],
       "lighting": [
-        "blue-hour"
+        "natural-light"
       ],
       "focalLengths": [
         "25mm"
@@ -1400,68 +1688,67 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/258909967/Twilight-Border-The-Folded-Wonderland",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/b1e512258909967.Y3JvcCwyMDQ4LDE2MDEsMCwyMzM.png",
+      "url": "https://www.behance.net/gallery/259351683/VESPER",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f45558259351683.Y3JvcCwyMjI5LDE3NDQsNTUsMA.png",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "sc-1524",
-      "title": "Punch-Drunk Love (1999) — Silhouette",
+      "id": "sc-676",
+      "title": "The Place Beyond The Pines (2012) — Neon",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
-      "category": "Inquadratura",
+      "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "silhouette",
-        "wide-shot"
+        "medium-shot",
+        "close-up"
       ],
       "cameraMoves": [],
       "lighting": [
-        "backlight",
+        "night-neon",
         "moody-dark"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "silhouette",
+        "neon",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/silhouette#punch-drunk-love-1999/punch-drunk-love-1999-1524",
-      "thumbnail": "https://shot.cafe/images/t/punch-drunk-love-1999-1524.png",
-      "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/neon#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-676",
+      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-676.jpg",
+      "meta": "ShotCafe · Tag Neon",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-over-the-shoulder",
-      "title": "Over the Shoulder — Tecnica Visiva",
+      "id": "ec-high-angle",
+      "title": "High Angle — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "over-the-shoulder",
-        "medium-shot"
+        "high-angle"
       ],
       "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "18mm"
       ],
       "tags": [
-        "over the shoulder",
+        "high angle",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/over-the-shoulder",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/09/10/taste_GBclm9h/d852248b266594100f4f1a6fb387d392.gif",
-      "meta": "Eyecandy · Over the Shoulder",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/high-angle",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/05/21/tumblr_b05bc5156b18df8265bc2cada693edb0_80f3b185_540/695e41abfdd2dbd21e2f2a9bc69e2f3a.gif",
+      "meta": "Eyecandy · High Angle",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-154057",
@@ -1493,20 +1780,20 @@
       "addedAt": "2026-11-23"
     },
     {
-      "id": "vm-1244824326",
-      "title": "When the Sea Was Calm",
+      "id": "vm-1235251718",
+      "title": "Dpat - Coda",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "extreme-close-up"
       ],
       "cameraMoves": [
         "tracking-shot"
       ],
       "lighting": [
-        "natural-light"
+        "backlight"
       ],
       "focalLengths": [
         "25mm"
@@ -1515,41 +1802,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1244824326",
-      "thumbnail": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_640?region=us",
-      "meta": "20 Steps · 18:05 · Staff Picks",
-      "addedAt": "2026-11-08"
+      "url": "https://vimeo.com/1235251718",
+      "thumbnail": "https://i.vimeocdn.com/video/2211693414-d4f6a51491e0ae33f88bfba729e138f6568c279e0f933a727def91249d9f7ac7-d_640?region=us",
+      "meta": "Adrian Villagomez · 3:58 · Staff Picks",
+      "addedAt": "2026-10-12"
     },
     {
-      "id": "bh-259141381",
-      "title": "Crushgrind",
-      "source": "Behance",
-      "sourceId": "behance",
-      "category": "Moodboard & Lookbook",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "behance",
-        "visual design",
-        "lookbook"
-      ],
-      "url": "https://www.behance.net/gallery/259141381/Crushgrind",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/db668d259141381.Y3JvcCwxMTc4LDkyMiwxMjUsMA.png",
-      "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "sc-572",
-      "title": "Fight Club (1999) — Neon",
+      "id": "sc-1804",
+      "title": "The Dreamers (2003) — Neon",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
@@ -1571,24 +1831,22 @@
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/neon#fight-club-1999/fight-club-1999-572",
-      "thumbnail": "https://shot.cafe/images/t/fight-club-1999-572.jpg",
+      "url": "https://shot.cafe/tag/neon#the-dreamers-2003/the-dreamers-2003-1804",
+      "thumbnail": "https://shot.cafe/images/t/the-dreamers-2003-1804.jpg",
       "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-first-person-pov",
-      "title": "First Person POV — Tecnica Visiva",
+      "id": "ec-low-angle",
+      "title": "Low Angle — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Movimento Camera",
+      "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
-        "pov"
+        "low-angle"
       ],
-      "cameraMoves": [
-        "handheld"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
@@ -1596,15 +1854,15 @@
         "18mm"
       ],
       "tags": [
-        "first person pov",
+        "low angle",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/first-person-pov",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/20/Red_Dead_Redemption_2_Features_a_Hilarious_Drunken_Sequence_1_eyXOcmq/5af5a21034afeb7308b2f87803e209cc.gif",
-      "meta": "Eyecandy · First Person POV",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/low-angle",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/04/5f5305fa17ecc8fa9bb4024c52661ad5/efcb3e9907e914f4f9f44427bc4749fe.gif",
+      "meta": "Eyecandy · Low Angle",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-158791",
@@ -1636,8 +1894,8 @@
       "addedAt": "2026-11-22"
     },
     {
-      "id": "vm-1247685305",
-      "title": "The Mustached Clown Circus/ El circo de los payasos bigotones",
+      "id": "vm-1244824326",
+      "title": "When the Sea Was Calm",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -1658,94 +1916,70 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1247685305",
-      "thumbnail": "https://i.vimeocdn.com/video/2227588527-081bf6436e652bb6b5dda9d9b61ad48a39e14fe02618cbfa717544cf6f1e9537-d_640?region=us",
-      "meta": "BICHA. Animation Studio · 10:20 · Staff Picks",
-      "addedAt": "2026-11-17"
+      "url": "https://vimeo.com/1244824326",
+      "thumbnail": "https://i.vimeocdn.com/video/2231611690-29f498fc4e2b6f8851ed8171ee2f19a20233d296e2586179252fdf2785e913d6-d_640?region=us",
+      "meta": "20 Steps · 18:05 · Staff Picks",
+      "addedAt": "2026-11-08"
     },
     {
-      "id": "bh-259309607",
-      "title": "Red Skin",
-      "source": "Behance",
-      "sourceId": "behance",
-      "category": "Moodboard & Lookbook",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "behance",
-        "visual design",
-        "lookbook"
-      ],
-      "url": "https://www.behance.net/gallery/259309607/Red-Skin",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/f31770259309607.Y3JvcCw1MTcsNDA0LDQzMCwyNDE.jpg",
-      "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "sc-676",
-      "title": "The Place Beyond The Pines (2012) — Neon",
+      "id": "sc-3097",
+      "title": "Apocalypse Now (1979) — Golden Hour",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "medium-shot",
-        "close-up"
+        "wide-shot",
+        "medium-shot"
       ],
       "cameraMoves": [],
       "lighting": [
-        "night-neon",
-        "moody-dark"
+        "golden-hour",
+        "natural-light"
       ],
       "focalLengths": [
-        "25mm"
+        "35-50mm"
       ],
       "tags": [
-        "neon",
+        "golden hour",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/neon#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-676",
-      "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-676.jpg",
-      "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/golden+hour#apocalypse-now-1979/apocalypse-now-1979-3097",
+      "thumbnail": "https://shot.cafe/images/t/apocalypse-now-1979-3097.jpg",
+      "meta": "ShotCafe · Tag Golden Hour",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-high-angle",
-      "title": "High Angle — Tecnica Visiva",
+      "id": "ec-arc-movement",
+      "title": "Arc Movement — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Inquadratura",
+      "category": "Movimento Camera",
       "mediaType": "gif",
       "shotTypes": [
-        "high-angle"
+        "medium-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "tracking-shot",
+        "parallax"
+      ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "18mm"
+        "35-50mm"
       ],
       "tags": [
-        "high angle",
+        "arc movement",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/high-angle",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Nu_Genea_-_Marechia_with_Celia_Kameni_Official_Video_ScwiM62/f74860ba611ac4feb96cf4cf14c806c5.gif",
-      "meta": "Eyecandy · High Angle",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/arc-movement",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/31/tumblr_99bcfb489d3fbb5d40dabdd96d916607_d60ca9f4_540/96abe680ae9d9c8245801bf4c600b442.gif",
+      "meta": "Eyecandy · Arc Movement",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-148128",
@@ -1777,89 +2011,64 @@
       "addedAt": "2026-11-21"
     },
     {
-      "id": "vm-1249436870",
-      "title": "Ramón Who Speaks to Ghosts",
-      "source": "Vimeo Staff Picks",
-      "sourceId": "vimeo",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tracking-shot"
-      ],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "staff picks",
-        "short film"
-      ],
-      "url": "https://vimeo.com/1249436870",
-      "thumbnail": "https://i.vimeocdn.com/video/2230203672-55ae7cae93faf407f4014ba0bcd31160534b1beff96b7f8417d25218c3c61266-d_640?region=us",
-      "meta": "Shervin Kermani · 7:34 · Staff Picks",
-      "addedAt": "2026-11-23"
-    },
-    {
-      "id": "sc-1804",
-      "title": "The Dreamers (2003) — Neon",
+      "id": "sc-4065",
+      "title": "The New World (2005) — Golden Hour",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
       "mediaType": "still",
       "shotTypes": [
-        "medium-shot",
-        "close-up"
+        "wide-shot",
+        "medium-shot"
       ],
       "cameraMoves": [],
       "lighting": [
-        "night-neon",
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "neon",
-        "shotcafe",
-        "movie still"
-      ],
-      "url": "https://shot.cafe/tag/neon#the-dreamers-2003/the-dreamers-2003-1804",
-      "thumbnail": "https://shot.cafe/images/t/the-dreamers-2003-1804.jpg",
-      "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "ec-low-angle",
-      "title": "Low Angle — Tecnica Visiva",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Inquadratura",
-      "mediaType": "gif",
-      "shotTypes": [
-        "low-angle"
-      ],
-      "cameraMoves": [],
-      "lighting": [
+        "golden-hour",
         "natural-light"
       ],
       "focalLengths": [
-        "18mm"
+        "35-50mm"
       ],
       "tags": [
-        "low angle",
+        "golden hour",
+        "shotcafe",
+        "movie still"
+      ],
+      "url": "https://shot.cafe/tag/golden+hour#the-new-world-2005/the-new-world-2005-4065",
+      "thumbnail": "https://shot.cafe/images/t/the-new-world-2005-4065.jpg",
+      "meta": "ShotCafe · Tag Golden Hour",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "ec-flash-cut",
+      "title": "Flash Cut — Tecnica Visiva",
+      "source": "Eyecandy",
+      "sourceId": "eyecandy",
+      "category": "Movimento Camera",
+      "mediaType": "gif",
+      "shotTypes": [
+        "close-up"
+      ],
+      "cameraMoves": [
+        "whip-pan"
+      ],
+      "lighting": [
+        "moody-dark",
+        "night-neon"
+      ],
+      "focalLengths": [
+        "35-50mm"
+      ],
+      "tags": [
+        "flash cut",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/low-angle",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/07/FF_2ClQR7S/860561ffe27191c5c128975238d59511.gif",
-      "meta": "Eyecandy · Low Angle",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/flash-cut",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-31T204728.459/f832cb33398fbf18abd749f780226809.gif",
+      "meta": "Eyecandy · Flash Cut",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-154590",
@@ -1891,36 +2100,8 @@
       "addedAt": "2026-11-20"
     },
     {
-      "id": "vm-1248815965",
-      "title": "I Got My Brother",
-      "source": "Vimeo Staff Picks",
-      "sourceId": "vimeo",
-      "category": "Cortometraggi & Video",
-      "mediaType": "video",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tracking-shot"
-      ],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "staff picks",
-        "short film"
-      ],
-      "url": "https://vimeo.com/1248815965",
-      "thumbnail": "https://i.vimeocdn.com/video/2229044852-9e946cb8a06281c44fdd83028bac506e05d7c851101f53db05f3415d176896c9-d_640?region=us",
-      "meta": "Breakwater Studios Ltd. · 16:38 · Staff Picks",
-      "addedAt": "2026-11-20"
-    },
-    {
-      "id": "sc-3097",
-      "title": "Apocalypse Now (1979) — Golden Hour",
+      "id": "sc-4931",
+      "title": "Cloud Atlas (2012) — Golden Hour",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
       "category": "Luce & Atmosfera",
@@ -1942,14 +2123,14 @@
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/golden+hour#apocalypse-now-1979/apocalypse-now-1979-3097",
-      "thumbnail": "https://shot.cafe/images/t/apocalypse-now-1979-3097.jpg",
+      "url": "https://shot.cafe/tag/golden+hour#cloud-atlas-2012/cloud-atlas-2012-4931",
+      "thumbnail": "https://shot.cafe/images/t/cloud-atlas-2012-4931.jpg",
       "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-arc-movement",
-      "title": "Arc Movement — Tecnica Visiva",
+      "id": "ec-echo-printing",
+      "title": "Echo Printing — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
       "category": "Movimento Camera",
@@ -1958,25 +2139,24 @@
         "medium-shot"
       ],
       "cameraMoves": [
-        "tracking-shot",
-        "parallax"
+        "handheld"
       ],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "25mm"
       ],
       "tags": [
-        "arc movement",
+        "echo printing",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/arc-movement",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/31/Kid_Culture_-_KEEP_IT_Official_Music_Video_6xuzfkd/3fffb2aade8cd7629e6f178c3894a285.gif",
-      "meta": "Eyecandy · Arc Movement",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/echo-printing",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/19/Vincent_Haycock_-_Echo_printing/e6b9699aac7dda693638c35210f39bec.gif",
+      "meta": "Eyecandy · Echo Printing",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-155079",
@@ -2010,47 +2190,44 @@
       "addedAt": "2026-11-19"
     },
     {
-      "id": "sc-4065",
-      "title": "The New World (2005) — Golden Hour",
+      "id": "sc-232",
+      "title": "Life Is Beautiful (1997) — Wide Shot",
       "source": "ShotCafe",
       "sourceId": "shotcafe",
-      "category": "Luce & Atmosfera",
+      "category": "Inquadratura",
       "mediaType": "still",
       "shotTypes": [
-        "wide-shot",
-        "medium-shot"
+        "wide-shot"
       ],
       "cameraMoves": [],
       "lighting": [
-        "golden-hour",
         "natural-light"
       ],
       "focalLengths": [
-        "35-50mm"
+        "18mm"
       ],
       "tags": [
-        "golden hour",
+        "wide shot",
         "shotcafe",
         "movie still"
       ],
-      "url": "https://shot.cafe/tag/golden+hour#the-new-world-2005/the-new-world-2005-4065",
-      "thumbnail": "https://shot.cafe/images/t/the-new-world-2005-4065.jpg",
-      "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-04"
+      "url": "https://shot.cafe/tag/wide+shot#life-is-beautiful-1997/life-is-beautiful-1997-232",
+      "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-232.jpg",
+      "meta": "ShotCafe · Tag Wide Shot",
+      "addedAt": "2026-12-07"
     },
     {
-      "id": "ec-flash-cut",
-      "title": "Flash Cut — Tecnica Visiva",
+      "id": "ec-double-exposure",
+      "title": "Double Exposure — Tecnica Visiva",
       "source": "Eyecandy",
       "sourceId": "eyecandy",
-      "category": "Movimento Camera",
+      "category": "Inquadratura",
       "mediaType": "gif",
       "shotTypes": [
+        "silhouette",
         "close-up"
       ],
-      "cameraMoves": [
-        "whip-pan"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "moody-dark",
         "night-neon"
@@ -2059,15 +2236,15 @@
         "35-50mm"
       ],
       "tags": [
-        "flash cut",
+        "double exposure",
         "eyecandy",
         "technique",
         "gif"
       ],
-      "url": "https://eyecannndy.com/technique/flash-cut",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-31T204728.459/f832cb33398fbf18abd749f780226809.gif",
-      "meta": "Eyecandy · Flash Cut",
-      "addedAt": "2026-12-04"
+      "url": "https://eyecannndy.com/technique/double-exposure",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/09/original_46a9b40f0d0204adbcd97faaf80fff9c/1b7e1664a491067ff7a267aa853e54de.gif",
+      "meta": "Eyecandy · Double Exposure",
+      "addedAt": "2026-12-07"
     },
     {
       "id": "fg-156437",
@@ -2100,182 +2277,6 @@
       "addedAt": "2026-11-17"
     },
     {
-      "id": "sc-4931",
-      "title": "Cloud Atlas (2012) — Golden Hour",
-      "source": "ShotCafe",
-      "sourceId": "shotcafe",
-      "category": "Luce & Atmosfera",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot",
-        "medium-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "golden-hour",
-        "natural-light"
-      ],
-      "focalLengths": [
-        "35-50mm"
-      ],
-      "tags": [
-        "golden hour",
-        "shotcafe",
-        "movie still"
-      ],
-      "url": "https://shot.cafe/tag/golden+hour#cloud-atlas-2012/cloud-atlas-2012-4931",
-      "thumbnail": "https://shot.cafe/images/t/cloud-atlas-2012-4931.jpg",
-      "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "ec-echo-printing",
-      "title": "Echo Printing — Tecnica Visiva",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Movimento Camera",
-      "mediaType": "gif",
-      "shotTypes": [
-        "medium-shot"
-      ],
-      "cameraMoves": [
-        "handheld"
-      ],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "echo printing",
-        "eyecandy",
-        "technique",
-        "gif"
-      ],
-      "url": "https://eyecannndy.com/technique/echo-printing",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/19/Vincent_Haycock_-_Echo_printing/e6b9699aac7dda693638c35210f39bec.gif",
-      "meta": "Eyecandy · Echo Printing",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "fg-155119",
-      "title": "Fantasia (1940)",
-      "source": "FilmGrab",
-      "sourceId": "filmgrab",
-      "category": "Inquadratura",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "35-50mm"
-      ],
-      "tags": [
-        "1.37:1",
-        "ben sharpsteen",
-        "david d. hand",
-        "ford beebe",
-        "film still"
-      ],
-      "url": "https://film-grab.com/2026/11/16/fantasia/",
-      "thumbnail": "https://film-grab.com/wp-content/uploads/2023/12/Fantasia-26.jpg",
-      "meta": "1940 · 1.37:1 · Ben Sharpsteen · David D. Hand",
-      "addedAt": "2026-11-16"
-    },
-    {
-      "id": "sc-232",
-      "title": "Life Is Beautiful (1997) — Wide Shot",
-      "source": "ShotCafe",
-      "sourceId": "shotcafe",
-      "category": "Inquadratura",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "natural-light"
-      ],
-      "focalLengths": [
-        "18mm"
-      ],
-      "tags": [
-        "wide shot",
-        "shotcafe",
-        "movie still"
-      ],
-      "url": "https://shot.cafe/tag/wide+shot#life-is-beautiful-1997/life-is-beautiful-1997-232",
-      "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-232.jpg",
-      "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "ec-double-exposure",
-      "title": "Double Exposure — Tecnica Visiva",
-      "source": "Eyecandy",
-      "sourceId": "eyecandy",
-      "category": "Inquadratura",
-      "mediaType": "gif",
-      "shotTypes": [
-        "silhouette",
-        "close-up"
-      ],
-      "cameraMoves": [],
-      "lighting": [
-        "moody-dark",
-        "night-neon"
-      ],
-      "focalLengths": [
-        "35-50mm"
-      ],
-      "tags": [
-        "double exposure",
-        "eyecandy",
-        "technique",
-        "gif"
-      ],
-      "url": "https://eyecannndy.com/technique/double-exposure",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/09/original_46a9b40f0d0204adbcd97faaf80fff9c/1b7e1664a491067ff7a267aa853e54de.gif",
-      "meta": "Eyecandy · Double Exposure",
-      "addedAt": "2026-12-04"
-    },
-    {
-      "id": "fg-154146",
-      "title": "Happy Hour (2015)",
-      "source": "FilmGrab",
-      "sourceId": "filmgrab",
-      "category": "Inquadratura",
-      "mediaType": "still",
-      "shotTypes": [
-        "wide-shot"
-      ],
-      "cameraMoves": [
-        "tilt"
-      ],
-      "lighting": [
-        "moody-dark"
-      ],
-      "focalLengths": [
-        "25mm"
-      ],
-      "tags": [
-        "1.85:1",
-        "japan",
-        "ryûsuke hamaguchi",
-        "yoshio kitagawa",
-        "film still"
-      ],
-      "url": "https://film-grab.com/2026/11/15/happy-hour/",
-      "thumbnail": "https://film-grab.com/wp-content/uploads/2023/11/Happy-Hour-44.jpg",
-      "meta": "2015 · 1.85:1 · Japan · Ryûsuke Hamaguchi",
-      "addedAt": "2026-11-15"
-    },
-    {
       "id": "sc-237",
       "title": "Life Is Beautiful (1997) — Wide Shot",
       "source": "ShotCafe",
@@ -2300,7 +2301,7 @@
       "url": "https://shot.cafe/tag/wide+shot#life-is-beautiful-1997/life-is-beautiful-1997-237",
       "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-237.jpg",
       "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-bolt-cam",
@@ -2331,7 +2332,7 @@
       "url": "https://eyecannndy.com/technique/bolt-cam",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/25/Dave_Meyers_-_Bolt_Cam/6d040c1ac8ecbc62bab4d21c522e5509.gif",
       "meta": "Eyecandy · Bolt Cam",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-333",
@@ -2358,7 +2359,7 @@
       "url": "https://shot.cafe/tag/wide+shot#one-flew-over-the-cuckoo-s-nest-1975/one-flew-over-the-cuckoo-s-nest-1975-333",
       "thumbnail": "https://shot.cafe/images/t/one-flew-over-the-cuckoo-s-nest-1975-333.jpg",
       "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-zoom-in",
@@ -2388,7 +2389,7 @@
       "url": "https://eyecannndy.com/technique/zoom-in",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/19/Fiona_Jane_-_Crash_Zoom/65b65eb8ed8c913d8c0432c1a5a3279c.gif",
       "meta": "Eyecandy · Crash Zoom / Push In",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-451",
@@ -2417,7 +2418,7 @@
       "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-451",
       "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-451.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-step-printing",
@@ -2447,7 +2448,7 @@
       "url": "https://eyecannndy.com/technique/step-printing",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/14/trimediting_281860788_551948849654096_4709793541408963767_n_1/3add4a13563f295d922012c55d5648ad.gif",
       "meta": "Eyecandy · Step Printing",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-464",
@@ -2476,7 +2477,7 @@
       "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-464",
       "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-464.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-worms-eye",
@@ -2505,7 +2506,7 @@
       "url": "https://eyecannndy.com/technique/worms-eye",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/03/19/Luciana_Baldovino_-_Object_POV/51cac2e11a4c91686fe1364702d08b8c.gif",
       "meta": "Eyecandy · Worm's Eye / Object POV",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-697",
@@ -2534,7 +2535,7 @@
       "url": "https://shot.cafe/tag/window#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-697",
       "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-697.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-locked-on",
@@ -2562,7 +2563,7 @@
       "url": "https://eyecannndy.com/technique/locked-on",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/23/Mar-31-202321-05-57/9c18a31da91796a30f02e578da2b94d8.gif",
       "meta": "Eyecandy · Locked On",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-614",
@@ -2590,7 +2591,7 @@
       "url": "https://shot.cafe/tag/eyes#fight-club-1999/fight-club-1999-614",
       "thumbnail": "https://shot.cafe/images/t/fight-club-1999-614.jpg",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "ec-fixed-camera",
@@ -2618,7 +2619,7 @@
       "url": "https://eyecannndy.com/technique/fixed-camera",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/20/Andrew_Niccol_-_Extreme_Close-Up/40d1ac5b55b6228ae2ed5f5dd51ba9ff.gif",
       "meta": "Eyecandy · Fixed Camera",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-856",
@@ -2646,7 +2647,7 @@
       "url": "https://shot.cafe/tag/eyes#gravity-2013/gravity-2013-856",
       "thumbnail": "https://shot.cafe/images/t/gravity-2013-856.jpg",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-1544",
@@ -2674,7 +2675,7 @@
       "url": "https://shot.cafe/tag/eyes#the-diving-bell-and-the-butterfly-2007/the-diving-bell-and-the-butterfly-2007-1544",
       "thumbnail": "https://shot.cafe/images/t/the-diving-bell-and-the-butterfly-2007-1544.png",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-733",
@@ -2703,7 +2704,7 @@
       "url": "https://shot.cafe/tag/portrait#the-master-2012/the-master-2012-733",
       "thumbnail": "https://shot.cafe/images/t/the-master-2012-733.jpg",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-2164",
@@ -2732,7 +2733,7 @@
       "url": "https://shot.cafe/tag/portrait#the-royal-tenenbaums-2001/the-royal-tenenbaums-2001-2164",
       "thumbnail": "https://shot.cafe/images/t/the-royal-tenenbaums-2001-2164.png",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-3745",
@@ -2761,7 +2762,7 @@
       "url": "https://shot.cafe/tag/portrait#rushmore-1998/rushmore-1998-3745",
       "thumbnail": "https://shot.cafe/images/t/rushmore-1998-3745.png",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-230",
@@ -2791,7 +2792,7 @@
       "url": "https://shot.cafe/tag/night#life-is-beautiful-1997/life-is-beautiful-1997-230",
       "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-230.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-342",
@@ -2821,7 +2822,7 @@
       "url": "https://shot.cafe/tag/night#one-flew-over-the-cuckoo-s-nest-1975/one-flew-over-the-cuckoo-s-nest-1975-342",
       "thumbnail": "https://shot.cafe/images/t/one-flew-over-the-cuckoo-s-nest-1975-342.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-387",
@@ -2851,7 +2852,7 @@
       "url": "https://shot.cafe/tag/night#the-green-mile-1999/the-green-mile-1999-387",
       "thumbnail": "https://shot.cafe/images/t/the-green-mile-1999-387.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-608",
@@ -2879,7 +2880,7 @@
       "url": "https://shot.cafe/tag/stairs#fight-club-1999/fight-club-1999-608",
       "thumbnail": "https://shot.cafe/images/t/fight-club-1999-608.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-845",
@@ -2907,7 +2908,7 @@
       "url": "https://shot.cafe/tag/stairs#synecdoche-new-york-2012/synecdoche-new-york-2012-845",
       "thumbnail": "https://shot.cafe/images/t/synecdoche-new-york-2012-845.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     },
     {
       "id": "sc-1050",
@@ -2935,7 +2936,7 @@
       "url": "https://shot.cafe/tag/stairs#bronson-2008/bronson-2008-1050",
       "thumbnail": "https://shot.cafe/images/t/bronson-2008-1050.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-04"
+      "addedAt": "2026-12-07"
     }
   ]
 }
