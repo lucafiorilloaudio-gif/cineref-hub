@@ -66,14 +66,14 @@ const CHIP_GROUPS = [
   },
   {
     key: 'focalLengths',
-    tabLabel: 'Focale APS-C',
-    fullTitle: 'Focale Equivalente (Sony APS-C)',
+    tabLabel: 'Focale iPhone',
+    fullTitle: 'Ottiche iPhone 16 Pro (Normal SDR) & DJI Mini 5 Pro',
     isMotion: false,
     chips: [
-      { id: '18mm', label: '18mm (27mm eq. Wide)', searchTerm: 'wide angle 28mm' },
-      { id: '25mm', label: '25mm (37.5mm eq. Cinema)', searchTerm: '35mm cinema lens' },
-      { id: '35-50mm', label: '35-50mm (50-75mm eq. Portrait)', searchTerm: '50mm portrait' },
-      { id: '85-135mm', label: '85-135mm (Tele Compression)', searchTerm: 'telephoto compression' }
+      { id: '0.5x-13mm', label: '0.5x · 13mm Ultra-Wide', searchTerm: 'wide angle ultra wide' },
+      { id: '1x-24mm', label: '1x · 24–35mm Fusion / Drone', searchTerm: '24mm 35mm cinema lens' },
+      { id: '2x-48mm', label: '2x · 48mm Portrait', searchTerm: '50mm portrait' },
+      { id: '5x-120mm', label: '5x · 120mm Tele Compression', searchTerm: 'telephoto compression' }
     ]
   }
 ];

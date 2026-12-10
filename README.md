@@ -6,7 +6,7 @@ Dashboard statica, veloce e mobile-first pensata per consultare sul set riferime
 
 - **100% statica per GitHub Pages**: zero backend, HTML5 + CSS3 + JavaScript vanilla con percorsi relativi (`./`).
 - **Ricerca universale & Quick Launch istantaneo**: digitando una keyword o selezionando un chip, la barra **Cerca subito su tutte le fonti** aggiorna 6 link one-tap verso la ricerca pre-filtrata di ShotCafe, FilmGrab, Eyecandy, Vimeo, NOWNESS e Behance.
-- **Menu rapido sul set**: chip cliccabili con un dito divisi per *Tipo di Inquadratura*, *Movimento Camera*, *Luce & Atmosfera* e *Focale Equivalente (Sony APS-C)*.
+- **Menu rapido sul set**: chip cliccabili con un dito divisi per *Tipo di Inquadratura*, *Movimento Camera*, *Luce & Atmosfera* e *Ottiche iPhone 16 Pro (Normal SDR) & DJI Mini 5 Pro* (`0.5x 13mm`, `1x 24–35mm`, `2x 48mm`, `5x 120mm`).
 - **Moodboard locale (`I miei preferiti`)**: salvataggio persistente in `localStorage` con note sul set per ogni frame e funzioni **Esporta JSON** / **Importa JSON** per sincronizzare tra smartphone e PC.
 - **Aggiornamento automatico settimanale**: GitHub Action (`.github/workflows/update-refs.yml`) che esegue `scripts/fetch_refs.py` ogni lunedì alle 06:00 UTC (e manualmente via `workflow_dispatch`).
 

@@ -97,19 +97,19 @@ def infer_tags_from_text(text: str, aspect: str = "") -> tuple[list[str], list[s
         if any(k in lower for k in kws):
             lights.append(cid)
 
-    if any(k in lower for k in ["18mm", "wide", "aerial", "2.39:1", "2.35:1", "landscape", "architecture"]):
-        focals.append("18mm")
-    if any(k in lower for k in ["25mm", "35mm", "cinema", "1.85:1", "tracking", "handheld", "dialogue"]):
-        focals.append("25mm")
-    if any(k in lower for k in ["50mm", "portrait", "medium", "close", "1.37:1", "1.66:1"]):
-        focals.append("35-50mm")
-    if any(k in lower for k in ["85mm", "135mm", "tele", "extreme close", "macro", "compression"]):
-        focals.append("85-135mm")
+    if any(k in lower for k in ["13mm", "0.5x", "wide", "aerial", "2.39:1", "2.35:1", "landscape", "architecture"]):
+        focals.append("0.5x-13mm")
+    if any(k in lower for k in ["24mm", "28mm", "35mm", "1x", "cinema", "1.85:1", "tracking", "handheld", "dialogue", "drone"]):
+        focals.append("1x-24mm")
+    if any(k in lower for k in ["48mm", "50mm", "2x", "portrait", "medium", "close", "1.37:1", "1.66:1"]):
+        focals.append("2x-48mm")
+    if any(k in lower for k in ["85mm", "120mm", "5x", "tele", "extreme close", "macro", "compression"]):
+        focals.append("5x-120mm")
 
     if not shots:
         shots.append("medium-shot" if "portrait" in lower else "wide-shot")
     if not focals:
-        focals.append("25mm")
+        focals.append("1x-24mm")
 
     return shots[:3], moves[:3], lights[:3], focals[:2]
 
@@ -229,27 +229,27 @@ def fetch_vimeo_staff_picks() -> list[dict]:
 
 
 EYECANDY_TECHNIQUE_MAP = {
-    "dolly-zoom": ("Dolly Zoom", ["dolly-zoom", "push-in"], ["medium-shot"], ["25mm"]),
-    "aerial": ("Aerial / Drone", ["drone-aerial"], ["wide-shot", "high-angle"], ["18mm"]),
-    "dolly-shot": ("Dolly Shot (Push In / Pull Out)", ["push-in", "pull-out"], ["wide-shot", "medium-shot"], ["25mm"]),
-    "tracking": ("Tracking Shot", ["tracking-shot"], ["medium-shot"], ["25mm"]),
-    "parallax": ("Parallax", ["parallax", "tracking-shot"], ["frame-in-frame"], ["25mm"]),
-    "whip-pan": ("Whip Pan", ["whip-pan"], ["medium-shot"], ["25mm"]),
-    "tilt": ("Tilt", ["tilt"], ["low-angle", "high-angle"], ["25mm"]),
-    "shaky-cam": ("Handheld / Shaky Cam", ["handheld"], ["close-up", "pov"], ["25mm"]),
-    "low-angle": ("Low Angle", [], ["low-angle"], ["18mm"]),
-    "high-angle": ("High Angle", [], ["high-angle"], ["18mm"]),
-    "first-person-pov": ("First Person POV", ["handheld"], ["pov"], ["18mm"]),
-    "over-the-shoulder": ("Over the Shoulder", [], ["over-the-shoulder", "medium-shot"], ["35-50mm"]),
-    "bolt-cam": ("Bolt Cam", ["push-in", "whip-pan"], ["close-up"], ["25mm"]),
-    "arc-movement": ("Arc Movement", ["tracking-shot", "parallax"], ["medium-shot"], ["35-50mm"]),
-    "flash-cut": ("Flash Cut", ["whip-pan"], ["close-up"], ["35-50mm"]),
-    "echo-printing": ("Echo Printing", ["handheld"], ["medium-shot"], ["25mm"]),
-    "double-exposure": ("Double Exposure", [], ["silhouette", "close-up"], ["35-50mm"]),
-    "zoom-in": ("Crash Zoom / Push In", ["push-in"], ["extreme-close-up"], ["85-135mm"]),
-    "step-printing": ("Step Printing", ["handheld"], ["medium-shot"], ["25mm"]),
-    "worms-eye": ("Worm's Eye / Object POV", [], ["low-angle", "pov"], ["18mm"]),
-    "motion-blur": ("Motion Blur", ["handheld", "whip-pan"], ["medium-shot"], ["25mm"]),
+    "dolly-zoom": ("Dolly Zoom", ["dolly-zoom", "push-in"], ["medium-shot"], ["1x-24mm"]),
+    "aerial": ("Aerial / Drone", ["drone-aerial"], ["wide-shot", "high-angle"], ["0.5x-13mm", "1x-24mm"]),
+    "dolly-shot": ("Dolly Shot (Push In / Pull Out)", ["push-in", "pull-out"], ["wide-shot", "medium-shot"], ["1x-24mm"]),
+    "tracking": ("Tracking Shot", ["tracking-shot"], ["medium-shot"], ["1x-24mm"]),
+    "parallax": ("Parallax", ["parallax", "tracking-shot"], ["frame-in-frame"], ["1x-24mm"]),
+    "whip-pan": ("Whip Pan", ["whip-pan"], ["medium-shot"], ["1x-24mm"]),
+    "tilt": ("Tilt", ["tilt"], ["low-angle", "high-angle"], ["1x-24mm"]),
+    "shaky-cam": ("Handheld / Shaky Cam", ["handheld"], ["close-up", "pov"], ["1x-24mm"]),
+    "low-angle": ("Low Angle", [], ["low-angle"], ["0.5x-13mm"]),
+    "high-angle": ("High Angle", [], ["high-angle"], ["0.5x-13mm"]),
+    "first-person-pov": ("First Person POV", ["handheld"], ["pov"], ["0.5x-13mm"]),
+    "over-the-shoulder": ("Over the Shoulder", [], ["over-the-shoulder", "medium-shot"], ["2x-48mm"]),
+    "bolt-cam": ("Bolt Cam", ["push-in", "whip-pan"], ["close-up"], ["1x-24mm"]),
+    "arc-movement": ("Arc Movement", ["tracking-shot", "parallax"], ["medium-shot"], ["2x-48mm"]),
+    "flash-cut": ("Flash Cut", ["whip-pan"], ["close-up"], ["2x-48mm"]),
+    "echo-printing": ("Echo Printing", ["handheld"], ["medium-shot"], ["1x-24mm"]),
+    "double-exposure": ("Double Exposure", [], ["silhouette", "close-up"], ["2x-48mm"]),
+    "zoom-in": ("Crash Zoom / Push In", ["push-in"], ["extreme-close-up"], ["5x-120mm"]),
+    "step-printing": ("Step Printing", ["handheld"], ["medium-shot"], ["1x-24mm"]),
+    "worms-eye": ("Worm's Eye / Object POV", [], ["low-angle", "pov"], ["0.5x-13mm"]),
+    "motion-blur": ("Motion Blur", ["handheld", "whip-pan"], ["medium-shot"], ["1x-24mm"]),
 }
 
 
@@ -339,19 +339,19 @@ def fetch_eyecandy() -> list[dict]:
 
 
 SHOTCAFE_TAGS = [
-    ("fog", ["wide-shot"], ["fog", "moody-dark"], ["25mm"], "Fog"),
-    ("forest", ["wide-shot", "frame-in-frame"], ["forest", "natural-light"], ["18mm", "25mm"], "Forest"),
-    ("silhouette", ["silhouette", "wide-shot"], ["backlight", "moody-dark"], ["35-50mm"], "Silhouette"),
-    ("low+angle", ["low-angle"], ["moody-dark"], ["18mm"], "Low Angle"),
-    ("backlight", ["silhouette", "medium-shot"], ["backlight", "golden-hour"], ["35-50mm"], "Backlight"),
-    ("neon", ["medium-shot", "close-up"], ["night-neon", "moody-dark"], ["25mm"], "Neon"),
-    ("golden+hour", ["wide-shot", "medium-shot"], ["golden-hour", "natural-light"], ["35-50mm"], "Golden Hour"),
-    ("wide+shot", ["wide-shot"], ["natural-light"], ["18mm"], "Wide Shot"),
-    ("window", ["frame-in-frame", "medium-shot"], ["natural-light", "backlight"], ["25mm"], "Window"),
-    ("eyes", ["extreme-close-up", "close-up"], ["moody-dark"], ["85-135mm"], "Eyes"),
-    ("portrait", ["close-up", "medium-shot"], ["natural-light"], ["35-50mm", "85-135mm"], "Portrait"),
-    ("night", ["wide-shot", "silhouette"], ["blue-hour", "night-neon", "moody-dark"], ["25mm"], "Night"),
-    ("stairs", ["high-angle", "frame-in-frame"], ["moody-dark"], ["18mm"], "Stairs"),
+    ("fog", ["wide-shot"], ["fog", "moody-dark"], ["1x-24mm"], "Fog"),
+    ("forest", ["wide-shot", "frame-in-frame"], ["forest", "natural-light"], ["0.5x-13mm", "1x-24mm"], "Forest"),
+    ("silhouette", ["silhouette", "wide-shot"], ["backlight", "moody-dark"], ["2x-48mm"], "Silhouette"),
+    ("low+angle", ["low-angle"], ["moody-dark"], ["0.5x-13mm"], "Low Angle"),
+    ("backlight", ["silhouette", "medium-shot"], ["backlight", "golden-hour"], ["2x-48mm"], "Backlight"),
+    ("neon", ["medium-shot", "close-up"], ["night-neon", "moody-dark"], ["1x-24mm"], "Neon"),
+    ("golden+hour", ["wide-shot", "medium-shot"], ["golden-hour", "natural-light"], ["2x-48mm"], "Golden Hour"),
+    ("wide+shot", ["wide-shot"], ["natural-light"], ["0.5x-13mm"], "Wide Shot"),
+    ("window", ["frame-in-frame", "medium-shot"], ["natural-light", "backlight"], ["1x-24mm"], "Window"),
+    ("eyes", ["extreme-close-up", "close-up"], ["moody-dark"], ["5x-120mm"], "Eyes"),
+    ("portrait", ["close-up", "medium-shot"], ["natural-light"], ["2x-48mm", "5x-120mm"], "Portrait"),
+    ("night", ["wide-shot", "silhouette"], ["blue-hour", "night-neon", "moody-dark"], ["1x-24mm"], "Night"),
+    ("stairs", ["high-angle", "frame-in-frame"], ["moody-dark"], ["0.5x-13mm"], "Stairs"),
 ]
 
 
