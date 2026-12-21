@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T08:13:34Z",
+  "updatedAt": "2026-12-21T14:48:05Z",
   "counts": {
     "total": 101,
     "shotcafe": 33,
@@ -36,7 +36,7 @@
       "url": "https://shot.cafe/tag/fog#synecdoche-new-york-2012/synecdoche-new-york-2012-846",
       "thumbnail": "https://shot.cafe/images/t/synecdoche-new-york-2012-846.jpg",
       "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-dolly-zoom",
@@ -67,7 +67,7 @@
       "url": "https://eyecannndy.com/technique/dolly-zoom",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/16/Daniel_Iglesias_Jr._-_Dolly_Zoom/4af236d0ea8cfe2d3ec6b0addd37d0e0.gif",
       "meta": "Eyecandy · Dolly Zoom",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-160408",
@@ -100,17 +100,17 @@
       "addedAt": "2026-12-13"
     },
     {
-      "id": "vm-1252153244",
-      "title": "Some Kind of Refuge",
+      "id": "vm-1187494142",
+      "title": "Arc'teryx: Yang Xiaohua",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "frame-in-frame"
       ],
       "cameraMoves": [
-        "handheld"
+        "tracking-shot"
       ],
       "lighting": [
         "natural-light"
@@ -122,14 +122,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1252153244",
-      "thumbnail": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_640?region=us",
-      "meta": "Alexandra Kern · 15:59 · Staff Picks",
-      "addedAt": "2026-12-02"
+      "url": "https://vimeo.com/1187494142",
+      "thumbnail": "https://i.vimeocdn.com/video/2151530467-03581218ebb9f575ea78df6e49e6c718ec2eab89aa327ce5be09fc5423e38b6e-d_640?region=us",
+      "meta": "Luka Yuanyuan Yang · 12:52 · Staff Picks",
+      "addedAt": "2026-04-28"
     },
     {
-      "id": "nw-0-limbes",
-      "title": "Limbes",
+      "id": "nw-0-stem",
+      "title": "STEM",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -141,24 +141,24 @@
         "tracking-shot"
       ],
       "lighting": [
-        "night-neon"
+        "moody-dark"
       ],
       "focalLengths": [
         "1x-24mm"
       ],
       "tags": [
-        "music and dance",
+        "art and design",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/limbes-karl-cannone/",
-      "thumbnail": "https://www.nowness.com/media/d2cn34tu/limbes-karl-cannone_1172-1.jpg",
-      "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-14"
+      "url": "https://www.nowness.com/films/stem-valentina-khodnevich/",
+      "thumbnail": "https://www.nowness.com/media/wb3j4fh2/screenshot-2026-08-10-at-133757-1.png",
+      "meta": "Nowness.com · Art and Design",
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259630961",
-      "title": "Liquid Characters | Red & Grey",
+      "id": "bh-259937135",
+      "title": "The Spring Anthology",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -178,10 +178,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259630961/Liquid-Characters-Red-Grey",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/a33ba0259630961.Y3JvcCwxNzU3LDEzNzQsNTMwLDU3OA.jpg",
+      "url": "https://www.behance.net/gallery/259937135/The-Spring-Anthology",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/c59adb259937135.Y3JvcCwxMTkzLDkzMywxMDMsNDQz.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-2289",
@@ -209,7 +209,7 @@
       "url": "https://shot.cafe/tag/fog#psycho-1998/psycho-1998-2289",
       "thumbnail": "https://shot.cafe/images/t/psycho-1998-2289.jpg",
       "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-aerial",
@@ -239,9 +239,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/aerial",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/1_TPTh5wn/09e74d77c7cf29df31383f1d32b54859.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/04/4_Xkb5gIn/d50b4c1e08a331904ae37a8d324e1ccc.gif",
       "meta": "Eyecandy · Aerial / Drone",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-159501",
@@ -273,8 +273,8 @@
       "addedAt": "2026-12-12"
     },
     {
-      "id": "vm-1250077978",
-      "title": "SULAIMANI by Vinnie Ann Bose",
+      "id": "vm-1231490967",
+      "title": "Round And Round",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -283,7 +283,7 @@
         "wide-shot"
       ],
       "cameraMoves": [
-        "pull-out"
+        "handheld"
       ],
       "lighting": [
         "natural-light"
@@ -295,14 +295,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1250077978",
-      "thumbnail": "https://i.vimeocdn.com/video/2232055909-a7bb8de4d75c9ba8960daa507bb89cb925b7a734588d277077a1c5d4ed8ac960-d_640?region=us",
-      "meta": "Pentacle Distribution · 20:15 · Staff Picks",
-      "addedAt": "2026-11-25"
+      "url": "https://vimeo.com/1231490967",
+      "thumbnail": "https://i.vimeocdn.com/video/2206671980-d8fd7831392f222b835edccaf674e0ad608a77251c07dc0fb1f2e758cbcae711-d_640?region=us",
+      "meta": "Christopher Dormoy · 3:29 · Staff Picks",
+      "addedAt": "2026-09-29"
     },
     {
-      "id": "nw-1-atlantic",
-      "title": "Atlantic",
+      "id": "nw-1-nowness-shorts-clay",
+      "title": "NOWNESS Shorts: CLAY",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -324,14 +324,14 @@
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/atlantic-alexander-stamatiadis-thimios-bakatakis/",
-      "thumbnail": "https://www.nowness.com/media/j0ujtgyj/atlantic_still_122.jpg",
+      "url": "https://www.nowness.com/films/clay-kevin-haefelin/",
+      "thumbnail": "https://www.nowness.com/media/avqnpcsx/clay-still-1.png",
       "meta": "Nowness.com · Culture and Lifestyles",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259470083",
-      "title": "Humanoid",
+      "id": "bh-260195143",
+      "title": "THE MODERN NOMADS for Sicky Magazine",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -351,10 +351,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259470083/Humanoid",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/9fc698259470083.Y3JvcCwxMDA3LDc4OCwxOTcsMA.png",
+      "url": "https://www.behance.net/gallery/260195143/THE-MODERN-NOMADS-for-Sicky-Magazine",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/83bb16260195143.Y3JvcCwxMTE4LDg3NCwwLDE4OA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-3026",
@@ -382,7 +382,7 @@
       "url": "https://shot.cafe/tag/fog#amelie-2001/amelie-2001-3026",
       "thumbnail": "https://shot.cafe/images/t/amelie-2001-3026.jpg",
       "meta": "ShotCafe · Tag Fog",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-dolly-shot",
@@ -412,9 +412,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/dolly-shot",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/giphy-2023-03-29T221444.446/e29cfabcc9748570cbc783450415daac.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/Mar-29-202319-32-37/522a1fa5cf7dac7bd61a5e6fa66dfe59.gif",
       "meta": "Eyecandy · Dolly Shot (Push In / Pull Out)",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-155553",
@@ -446,14 +446,14 @@
       "addedAt": "2026-12-11"
     },
     {
-      "id": "vm-1253730611",
-      "title": "How's Archie?",
+      "id": "vm-1245173808",
+      "title": "JERHY",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "frame-in-frame"
+        "wide-shot"
       ],
       "cameraMoves": [
         "tracking-shot"
@@ -468,14 +468,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1253730611",
-      "thumbnail": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_640?region=us",
-      "meta": "Welcome Aboard · 16:15 · Staff Picks",
-      "addedAt": "2026-12-08"
+      "url": "https://vimeo.com/1245173808",
+      "thumbnail": "https://i.vimeocdn.com/video/2224152503-6a314de53acd4a250d6ec0c8b9f81a63a893a34c94d5378bb4f7e4db4e5d85c6-d_640?region=us",
+      "meta": "John Ortiz · 20:19 · Staff Picks",
+      "addedAt": "2026-11-09"
     },
     {
-      "id": "nw-2-opoku",
-      "title": "Opoku",
+      "id": "nw-2-the-history-of-concrete",
+      "title": "The History of Concrete",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -484,7 +484,7 @@
         "wide-shot"
       ],
       "cameraMoves": [
-        "tracking-shot"
+        "handheld"
       ],
       "lighting": [
         "moody-dark"
@@ -497,37 +497,37 @@
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/opoku-ghana-julian-thomas/",
-      "thumbnail": "https://www.nowness.com/media/tgglfrqz/opoku-slide-12.png",
+      "url": "https://www.nowness.com/films/the-history-of-concrete-john-wilson/",
+      "thumbnail": "https://www.nowness.com/media/nekhdhf4/history-of-concrete-still-3.png",
       "meta": "Nowness.com · Culture and Lifestyles",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259642535",
-      "title": "10 Sports & Portrait Illustrations",
+      "id": "bh-260159335",
+      "title": "Butterfree, Digital illustration",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
       "mediaType": "still",
       "shotTypes": [
-        "close-up"
+        "wide-shot"
       ],
       "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
       "focalLengths": [
-        "2x-48mm"
+        "1x-24mm"
       ],
       "tags": [
         "behance",
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259642535/10-Sports-Portrait-Illustrations",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/a4c5ca259642535.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
+      "url": "https://www.behance.net/gallery/260159335/Butterfree-Digital-illustration",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/192dcd260159335.Y3JvcCwxNDAwLDEwOTUsMCwxNTk.png",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-689",
@@ -557,7 +557,7 @@
       "url": "https://shot.cafe/tag/forest#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-689",
       "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-689.jpg",
       "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-tracking",
@@ -585,9 +585,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/tracking",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/1.2_TEqDyqM/c537aa98622bcb1eb5643e634a7cfd3b.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/01/5_qCTN42k/b6ca4478654326d8241177e6a7a5c942.gif",
       "meta": "Eyecandy · Tracking Shot",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-157016",
@@ -619,8 +619,8 @@
       "addedAt": "2026-12-09"
     },
     {
-      "id": "vm-1243207212",
-      "title": "Field of Vision - Free Lyric",
+      "id": "vm-1252521403",
+      "title": "Achiever",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -635,20 +635,20 @@
         "natural-light"
       ],
       "focalLengths": [
-        "1x-24mm"
+        "2x-48mm"
       ],
       "tags": [
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1243207212",
-      "thumbnail": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_640?region=us",
-      "meta": "Field of Vision · 31:15 · Staff Picks",
-      "addedAt": "2026-11-04"
+      "url": "https://vimeo.com/1252521403",
+      "thumbnail": "https://i.vimeocdn.com/video/2233698222-d21694a4b1bc22f7dbcb5a0993d6ca15c19d3fc2552f385e2af3e118dcc10db4-d_640?region=us",
+      "meta": "Charlie Traisman · 14:49 · Staff Picks",
+      "addedAt": "2026-12-03"
     },
     {
-      "id": "nw-3-soft-shell",
-      "title": "Soft Shell",
+      "id": "nw-3-the-fountain",
+      "title": "The Fountain",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -663,21 +663,21 @@
         "moody-dark"
       ],
       "focalLengths": [
-        "0.5x-13mm"
+        "1x-24mm"
       ],
       "tags": [
         "music and dance",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/soft-shell-izaak-brandt/",
-      "thumbnail": "https://www.nowness.com/media/3l1ceqzp/screenshot-2026-12-07-at-175022.png",
+      "url": "https://www.nowness.com/films/the-fountain-edmund-fraser-liam-john-saul-nash/",
+      "thumbnail": "https://www.nowness.com/media/xrjemjtg/screenshot-2026-12-14-at-175723.png",
       "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259378419",
-      "title": "Mercedes AMG - Vice City",
+      "id": "bh-260150903",
+      "title": "JML",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -697,10 +697,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259378419/Mercedes-AMG-Vice-City",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/c9d458259378419.Y3JvcCwzNTA4LDI3NDMsMCw3OTA.jpg",
+      "url": "https://www.behance.net/gallery/260150903/JML",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/795033260150903.Y3JvcCw1MzI3LDQxNjcsNzI1LDA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1609",
@@ -730,7 +730,7 @@
       "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1609",
       "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1609.jpg",
       "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-parallax",
@@ -759,9 +759,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/parallax",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/14/ULTIMATE_SINATRA_-_FRANK_SINATRAS_100th_BIRTHDAY_2.5D_PARALLAX_qUwbL9Y/368e3db385b77914c6af6f2b8e1e4fd1.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/12/Jan-11-2024_20-29-48/d0771e4d3f5e067946e98daa5af18a31.gif",
       "meta": "Eyecandy · Parallax",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-157114",
@@ -793,8 +793,8 @@
       "addedAt": "2026-12-08"
     },
     {
-      "id": "vm-1252536313",
-      "title": "The Boys and the Bees",
+      "id": "vm-1251136549",
+      "title": "Buckskin",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -806,6 +806,7 @@
         "tracking-shot"
       ],
       "lighting": [
+        "backlight",
         "forest"
       ],
       "focalLengths": [
@@ -815,20 +816,20 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1252536313",
-      "thumbnail": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_640?region=us",
-      "meta": "arielle knight · 19:04 · Staff Picks",
-      "addedAt": "2026-12-03"
+      "url": "https://vimeo.com/1251136549",
+      "thumbnail": "https://i.vimeocdn.com/video/2232819252-db3aaa01785c6133516a3d1ef4eec41526d5565a42ed9ef4d0796fb2d8a967f5-d_640?region=us",
+      "meta": "mars verrone · 17:35 · Staff Picks",
+      "addedAt": "2026-11-29"
     },
     {
-      "id": "nw-4-inner-worlds-koray-duman",
-      "title": "Inner Worlds: Koray Duman",
+      "id": "nw-4-desk-distractions",
+      "title": "Desk Distractions",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "frame-in-frame"
+        "wide-shot"
       ],
       "cameraMoves": [
         "tracking-shot"
@@ -837,21 +838,21 @@
         "moody-dark"
       ],
       "focalLengths": [
-        "0.5x-13mm"
+        "1x-24mm"
       ],
       "tags": [
-        "art and design",
+        "music and dance",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/koray-duman-art-basel/",
-      "thumbnail": "https://www.nowness.com/media/v4gfctdd/ab-koray-duman-still-3.png",
-      "meta": "Nowness.com · Art and Design",
-      "addedAt": "2026-12-14"
+      "url": "https://www.nowness.com/films/desk-distractions-sam-nicklin/",
+      "thumbnail": "https://www.nowness.com/media/gsaih3d0/still-2026-12-09-092052_515.jpg",
+      "meta": "Nowness.com · Music and Dance",
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259594669",
-      "title": "Ticino Park",
+      "id": "bh-259987795",
+      "title": "Day Tripper 2",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -871,10 +872,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259594669/Ticino-Park",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/7a3a06259594669.Y3JvcCw1NzI3LDQ0ODAsNjM3LDA.jpg",
+      "url": "https://www.behance.net/gallery/259987795/Day-Tripper-2",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/0c4d54259987795.Y3JvcCwxNTAwLDExNzMsMCwyNjc.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1624",
@@ -904,7 +905,7 @@
       "url": "https://shot.cafe/tag/forest#true-grit-2007/true-grit-2007-1624",
       "thumbnail": "https://shot.cafe/images/t/true-grit-2007-1624.jpg",
       "meta": "ShotCafe · Tag Forest",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-whip-pan",
@@ -934,7 +935,7 @@
       "url": "https://eyecannndy.com/technique/whip-pan",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/Mar-28-202319-12-01/9e5f08cd59aa84d83ba0168d1a7f5dfc.gif",
       "meta": "Eyecandy · Whip Pan",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-163992",
@@ -968,38 +969,36 @@
       "addedAt": "2026-12-06"
     },
     {
-      "id": "vm-1253694470",
-      "title": "Beneath the Night",
+      "id": "vm-1252153244",
+      "title": "Some Kind of Refuge",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "close-up"
+        "wide-shot"
       ],
       "cameraMoves": [
-        "tracking-shot"
+        "handheld"
       ],
       "lighting": [
-        "night-neon"
+        "natural-light"
       ],
       "focalLengths": [
         "1x-24mm"
       ],
       "tags": [
         "staff picks",
-        "short film",
-        "short",
-        "film"
+        "short film"
       ],
-      "url": "https://vimeo.com/1253694470",
-      "thumbnail": "https://i.vimeocdn.com/video/2236525259-ff90d4a56a376f1f3db151e01cf47e58bdd886c75adacd85fb48248faef816b5-d_640?region=us",
-      "meta": "Maximilian Karakatsanis · 13:25 · Staff Picks",
-      "addedAt": "2026-12-08"
+      "url": "https://vimeo.com/1252153244",
+      "thumbnail": "https://i.vimeocdn.com/video/2236734769-8dedc40cf0e991570efbf03d5ba863427039b644f2f47da18977f55577f7a3b2-d_640?region=us",
+      "meta": "Alexandra Kern · 15:59 · Staff Picks",
+      "addedAt": "2026-12-02"
     },
     {
-      "id": "nw-5-in-motion-back-room-beatitudes",
-      "title": "In Motion: Back Room Beatitudes",
+      "id": "nw-5-limbes",
+      "title": "Limbes",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -1011,8 +1010,7 @@
         "tracking-shot"
       ],
       "lighting": [
-        "night-neon",
-        "moody-dark"
+        "night-neon"
       ],
       "focalLengths": [
         "1x-24mm"
@@ -1022,14 +1020,14 @@
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/back-room-beatitudes-jordan-robson-haider-ackermann/",
-      "thumbnail": "https://www.nowness.com/media/xerh0sdm/back-room-beatitudes-still-9.png",
+      "url": "https://www.nowness.com/films/limbes-karl-cannone/",
+      "thumbnail": "https://www.nowness.com/media/d2cn34tu/limbes-karl-cannone_1172-1.jpg",
       "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259767277",
-      "title": "Detourists. Traveling mice.",
+      "id": "bh-259326159",
+      "title": "Gmund Brand Strategy & Identity Design",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1049,10 +1047,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259767277/Detourists-Traveling-mice",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/e0c8c6259767277.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
+      "url": "https://www.behance.net/gallery/259326159/Gmund-Brand-Strategy-Identity-Design",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/cd3f3d259326159.Y3JvcCwxNDAwLDEwOTUsMCwzMjk.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-712",
@@ -1081,7 +1079,7 @@
       "url": "https://shot.cafe/tag/silhouette#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-712",
       "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-712.jpg",
       "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-tilt",
@@ -1110,9 +1108,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/tilt",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/02/Graubunden_-_Best_Version_DC_UKcZnyq/413e8cc9277e371bfd67e6dd15ec3dc4.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/6_MPCbSSB/eb9c4deae60e4c0d64d07ee01259f1b0.gif",
       "meta": "Eyecandy · Tilt",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-155338",
@@ -1144,17 +1142,17 @@
       "addedAt": "2026-12-05"
     },
     {
-      "id": "vm-1253616377",
-      "title": "I Think About Birds",
+      "id": "vm-1250077978",
+      "title": "SULAIMANI by Vinnie Ann Bose",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "high-angle"
+        "wide-shot"
       ],
       "cameraMoves": [
-        "handheld"
+        "pull-out"
       ],
       "lighting": [
         "natural-light"
@@ -1166,14 +1164,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1253616377",
-      "thumbnail": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_640?region=us",
-      "meta": "Johanna Gustin · 12:43 · Staff Picks",
-      "addedAt": "2026-12-08"
+      "url": "https://vimeo.com/1250077978",
+      "thumbnail": "https://i.vimeocdn.com/video/2232055909-a7bb8de4d75c9ba8960daa507bb89cb925b7a734588d277077a1c5d4ed8ac960-d_640?region=us",
+      "meta": "Pentacle Distribution · 20:15 · Staff Picks",
+      "addedAt": "2026-11-25"
     },
     {
-      "id": "nw-6-takuya-nakamura-a-live-performan",
-      "title": "Takuya Nakamura - A Live Performance",
+      "id": "nw-6-atlantic",
+      "title": "Atlantic",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
@@ -1182,7 +1180,7 @@
         "wide-shot"
       ],
       "cameraMoves": [
-        "tilt"
+        "tracking-shot"
       ],
       "lighting": [
         "moody-dark"
@@ -1191,18 +1189,18 @@
         "1x-24mm"
       ],
       "tags": [
-        "music and dance",
+        "culture and lifestyles",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/takuya-nakamura-a-live-performance-ryan-ashley-james/",
-      "thumbnail": "https://www.nowness.com/media/gnefoelk/screenshot-2026-12-01-at-183005.png",
-      "meta": "Nowness.com · Music and Dance",
-      "addedAt": "2026-12-14"
+      "url": "https://www.nowness.com/films/atlantic-alexander-stamatiadis-thimios-bakatakis/",
+      "thumbnail": "https://www.nowness.com/media/j0ujtgyj/atlantic_still_122.jpg",
+      "meta": "Nowness.com · Culture and Lifestyles",
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-259327367",
-      "title": "Luum Textiles Brand Strategy & Identity Design",
+      "id": "bh-260047539",
+      "title": "FT x NiCE conceptual illustrations",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1210,7 +1208,9 @@
       "shotTypes": [
         "wide-shot"
       ],
-      "cameraMoves": [],
+      "cameraMoves": [
+        "tilt"
+      ],
       "lighting": [
         "natural-light"
       ],
@@ -1222,10 +1222,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259327367/Luum-Textiles-Brand-Strategy-Identity-Design",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/0eb9ad259327367.Y3JvcCwxMDcwLDgzNywxNjQsMA.jpg",
+      "url": "https://www.behance.net/gallery/260047539/FT-x-NiCE-conceptual-illustrations",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/ebdac9260047539.Y3JvcCw5OTQsNzc4LDQwMyww.png",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1056",
@@ -1254,7 +1254,7 @@
       "url": "https://shot.cafe/tag/silhouette#bronson-2008/bronson-2008-1056",
       "thumbnail": "https://shot.cafe/images/t/bronson-2008-1056.jpg",
       "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-shaky-cam",
@@ -1283,9 +1283,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/shaky-cam",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/LoveYourz_3Se9Sb1/c7f111544c1e2c339f76a22c3b3a5614.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/11/Lil_Uzi_Vert_-_Just_Wanna_Rock_Official_Music_Video_5Z6rF2r/5e52ff2f184262617e821de90d2e0f2f.gif",
       "meta": "Eyecandy · Handheld / Shaky Cam",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-164129",
@@ -1317,14 +1317,14 @@
       "addedAt": "2026-12-03"
     },
     {
-      "id": "vm-1253348279",
-      "title": "The Last Cinnamon Roll",
+      "id": "vm-1253730611",
+      "title": "How's Archie?",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "extreme-close-up"
+        "frame-in-frame"
       ],
       "cameraMoves": [
         "tracking-shot"
@@ -1339,44 +1339,43 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1253348279",
-      "thumbnail": "https://i.vimeocdn.com/video/2235357026-79e868895fba442f08024c74857348d00a017f98f689aaeb0eb14f9c2799fbae-d_640?region=us",
-      "meta": "Michael Langan · 9:10 · Staff Picks",
-      "addedAt": "2026-12-07"
+      "url": "https://vimeo.com/1253730611",
+      "thumbnail": "https://i.vimeocdn.com/video/2235321949-a2f6579f468471e950fe245282ee85c9f3a543b046b570931a7069ef460fceab-d_640?region=us",
+      "meta": "Welcome Aboard · 16:15 · Staff Picks",
+      "addedAt": "2026-12-08"
     },
     {
-      "id": "nw-7-raw-materials-nidal",
-      "title": "Raw Materials: Nidal",
+      "id": "nw-7-opoku",
+      "title": "Opoku",
       "source": "NOWNESS",
       "sourceId": "nowness",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "frame-in-frame"
+        "wide-shot"
       ],
       "cameraMoves": [
-        "tracking-shot",
-        "handheld"
+        "tracking-shot"
       ],
       "lighting": [
         "moody-dark"
       ],
       "focalLengths": [
-        "0.5x-13mm"
+        "1x-24mm"
       ],
       "tags": [
-        "art and design",
+        "culture and lifestyles",
         "nowness",
         "editorial film"
       ],
-      "url": "https://www.nowness.com/films/nidal-pol-agusti-javier-senosiain-conjunto-satelite-mexico/",
-      "thumbnail": "https://www.nowness.com/media/ipoegqln/nidal_still_002.png",
-      "meta": "Nowness.com · Art and Design",
-      "addedAt": "2026-12-14"
+      "url": "https://www.nowness.com/films/opoku-ghana-julian-thomas/",
+      "thumbnail": "https://www.nowness.com/media/tgglfrqz/opoku-slide-12.png",
+      "meta": "Nowness.com · Culture and Lifestyles",
+      "addedAt": "2026-12-21"
     },
     {
-      "id": "bh-258732879",
-      "title": "Figures in lines",
+      "id": "bh-258719093",
+      "title": "PORSCHE CARRERA GT - RM SOTHEBYS",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1384,9 +1383,7 @@
       "shotTypes": [
         "wide-shot"
       ],
-      "cameraMoves": [
-        "handheld"
-      ],
+      "cameraMoves": [],
       "lighting": [
         "natural-light"
       ],
@@ -1398,10 +1395,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/258732879/Figures-in-lines",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/9eeadf258732879.Y3JvcCwyNTAwLDE5NTUsMCw2ODY.jpg",
+      "url": "https://www.behance.net/gallery/258719093/PORSCHE-CARRERA-GT-RM-SOTHEBYS",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/5ee2dc258719093.Y3JvcCwyMzAxLDE4MDAsMTk5LDA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1524",
@@ -1430,7 +1427,7 @@
       "url": "https://shot.cafe/tag/silhouette#punch-drunk-love-1999/punch-drunk-love-1999-1524",
       "thumbnail": "https://shot.cafe/images/t/punch-drunk-love-1999-1524.png",
       "meta": "ShotCafe · Tag Silhouette",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-over-the-shoulder",
@@ -1457,9 +1454,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/over-the-shoulder",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/10/3_t55VStU/8e5d41fdf839a44b3828d8b44f09c617.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/03/13/Our_England___The_official_England_squad_announcement_for_Womens_EURO_20_DHm2KFi/548b2ce0e0a24dbf734899dc5d05af88.gif",
       "meta": "Eyecandy · Over the Shoulder",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-155046",
@@ -1490,8 +1487,8 @@
       "addedAt": "2026-11-30"
     },
     {
-      "id": "vm-1252990762",
-      "title": "RANDAGHI",
+      "id": "vm-1243207212",
+      "title": "Field of Vision - Free Lyric",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
@@ -1512,14 +1509,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1252990762",
-      "thumbnail": "https://i.vimeocdn.com/video/2234295363-c549235b791643004b3d2b950d338a29564ed9931aa8bcbf528c6cea3f8722bc-d_640?region=us",
-      "meta": "wehateyoutv · 14:24 · Staff Picks",
-      "addedAt": "2026-12-05"
+      "url": "https://vimeo.com/1243207212",
+      "thumbnail": "https://i.vimeocdn.com/video/2221674657-6fcbadd96f994d6c38df944e2cf8a12350a4008d0b7cc55df62b46aa4d6a0bd5-d_640?region=us",
+      "meta": "Field of Vision · 31:15 · Staff Picks",
+      "addedAt": "2026-11-04"
     },
     {
-      "id": "bh-259611691",
-      "title": "Dancing Queen ? ABBA The Museum",
+      "id": "bh-94790741",
+      "title": "Selected Vector Illustrations",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1539,10 +1536,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259611691/Dancing-Queen-ABBA-The-Museum",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/9f9170259611691.Y3JvcCwxMDAyLDc4NCwxOTYsNDAx.png",
+      "url": "https://www.behance.net/gallery/94790741/Selected-Vector-Illustrations",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/64198394790741.Y3JvcCwyNDE3LDE4OTEsNDEsMA.jpg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-572",
@@ -1571,7 +1568,7 @@
       "url": "https://shot.cafe/tag/neon#fight-club-1999/fight-club-1999-572",
       "thumbnail": "https://shot.cafe/images/t/fight-club-1999-572.jpg",
       "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-first-person-pov",
@@ -1599,9 +1596,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/first-person-pov",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/02/15/NikeTake_It_To_The_Next_Level_-_Directors_Cut_HD_whE84zY/39c11c5a8d6419a6fe1ce1be647edec6.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/07/07/FF_dVCsai0/a52d9923d34b9bac3ca7744c1db12008.gif",
       "meta": "Eyecandy · First Person POV",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-155386",
@@ -1633,21 +1630,20 @@
       "addedAt": "2026-11-29"
     },
     {
-      "id": "vm-1251800528",
-      "title": "Listen",
+      "id": "vm-1252536313",
+      "title": "The Boys and the Bees",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "close-up",
-        "extreme-close-up"
+        "wide-shot"
       ],
       "cameraMoves": [
         "tracking-shot"
       ],
       "lighting": [
-        "natural-light"
+        "forest"
       ],
       "focalLengths": [
         "1x-24mm"
@@ -1656,14 +1652,14 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1251800528",
-      "thumbnail": "https://i.vimeocdn.com/video/2234095335-69b8e7a83ff118807dac704648ca0dd3768c347c65e09a49c67dcf730bc4f773-d_640?region=us",
-      "meta": "The New York Times · 14:43 · Staff Picks",
-      "addedAt": "2026-12-01"
+      "url": "https://vimeo.com/1252536313",
+      "thumbnail": "https://i.vimeocdn.com/video/2234091613-c909d35e200405535bd0c63c84664763d0d5342eb7e44dbde8394bb8ca400600-d_640?region=us",
+      "meta": "arielle knight · 19:04 · Staff Picks",
+      "addedAt": "2026-12-03"
     },
     {
-      "id": "bh-259753537",
-      "title": "Day Tripper 1",
+      "id": "bh-260078965",
+      "title": "Circuit",
       "source": "Behance",
       "sourceId": "behance",
       "category": "Moodboard & Lookbook",
@@ -1683,10 +1679,10 @@
         "visual design",
         "lookbook"
       ],
-      "url": "https://www.behance.net/gallery/259753537/Day-Tripper-1",
-      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/202/ba3b03259753537.Y3JvcCwxMjkyLDEwMTEsMTA1LDA.jpg",
+      "url": "https://www.behance.net/gallery/260078965/Circuit",
+      "thumbnail": "https://mir-s3-cdn-cf.behance.net/projects/404/7a6c27260078965.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.jpeg",
       "meta": "Behance · Featured Project",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-676",
@@ -1715,7 +1711,7 @@
       "url": "https://shot.cafe/tag/neon#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-676",
       "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-676.jpg",
       "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-high-angle",
@@ -1741,9 +1737,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/high-angle",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/29/Apr-21-202319-13-53/4a02d61dbbc137a57e89169d639194d9.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/29/tumblr_cfd9d59ef67d5a9b443cb98db1a0cf8d_9122d59d_540/81bcc61026ca39961d4ac0ca3d210995.gif",
       "meta": "Eyecandy · High Angle",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-157966",
@@ -1778,32 +1774,34 @@
       "addedAt": "2026-11-28"
     },
     {
-      "id": "vm-1252800056",
-      "title": "CHÄIR",
+      "id": "vm-1253694470",
+      "title": "Beneath the Night",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "close-up"
       ],
       "cameraMoves": [
         "tracking-shot"
       ],
       "lighting": [
-        "natural-light"
+        "night-neon"
       ],
       "focalLengths": [
         "1x-24mm"
       ],
       "tags": [
         "staff picks",
-        "short film"
+        "short film",
+        "short",
+        "film"
       ],
-      "url": "https://vimeo.com/1252800056",
-      "thumbnail": "https://i.vimeocdn.com/video/2235229272-b1424b0f7e14d07edb6915d7a3d2902a8ee2e9ae26eb0ddd80ee0e0cea5de584-d_640?region=us",
-      "meta": "Chris McInroy · 6:18 · Staff Picks",
-      "addedAt": "2026-12-04"
+      "url": "https://vimeo.com/1253694470",
+      "thumbnail": "https://i.vimeocdn.com/video/2237603516-61c1cc26ae69b913ed723456fa4184519acf50bba2576dc3191e4a012f803abf-d_640?region=us",
+      "meta": "Maximilian Karakatsanis · 13:25 · Staff Picks",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "sc-1804",
@@ -1832,7 +1830,7 @@
       "url": "https://shot.cafe/tag/neon#the-dreamers-2003/the-dreamers-2003-1804",
       "thumbnail": "https://shot.cafe/images/t/the-dreamers-2003-1804.jpg",
       "meta": "ShotCafe · Tag Neon",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-low-angle",
@@ -1858,9 +1856,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/low-angle",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/28/Apr-15-202323-43-57/14ed0ef9186c513db2f43974dd6f5d85.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/06/3_Y0BURTm/3144c5cdc76c24c9d8a2a9d2e151f2f6.gif",
       "meta": "Eyecandy · Low Angle",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-154017",
@@ -1892,17 +1890,17 @@
       "addedAt": "2026-11-27"
     },
     {
-      "id": "vm-1231622682",
-      "title": "shiritori",
+      "id": "vm-1253616377",
+      "title": "I Think About Birds",
       "source": "Vimeo Staff Picks",
       "sourceId": "vimeo",
       "category": "Cortometraggi & Video",
       "mediaType": "video",
       "shotTypes": [
-        "wide-shot"
+        "high-angle"
       ],
       "cameraMoves": [
-        "tracking-shot"
+        "handheld"
       ],
       "lighting": [
         "natural-light"
@@ -1914,10 +1912,10 @@
         "staff picks",
         "short film"
       ],
-      "url": "https://vimeo.com/1231622682",
-      "thumbnail": "https://i.vimeocdn.com/video/2206835087-a83f89276c3a8819dd9ed7ccf212b11c1278dc7a8208b87fe01c621bb7f399e1-d_640?region=us",
-      "meta": "Hitoshi Morita · 2:09 · Staff Picks",
-      "addedAt": "2026-09-30"
+      "url": "https://vimeo.com/1253616377",
+      "thumbnail": "https://i.vimeocdn.com/video/2235214844-032328c366c1601cd1351787eebe4e9965102733df2578189443c148f2efeddd-d_640?region=us",
+      "meta": "Johanna Gustin · 12:43 · Staff Picks",
+      "addedAt": "2026-12-08"
     },
     {
       "id": "sc-3097",
@@ -1946,7 +1944,7 @@
       "url": "https://shot.cafe/tag/golden+hour#apocalypse-now-1979/apocalypse-now-1979-3097",
       "thumbnail": "https://shot.cafe/images/t/apocalypse-now-1979-3097.jpg",
       "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-arc-movement",
@@ -1975,9 +1973,9 @@
         "gif"
       ],
       "url": "https://eyecannndy.com/technique/arc-movement",
-      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2024/01/13/AAP_Rocky_-_AAP_Forever_Official_Video_ft._Moby_VRR5yGe/86695c18cfc227327c2c68afabe7887e.gif",
+      "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/clip/2023/12/30/giphy-2023-03-29T214503.360/27de719c26bf92a0f7ce0461fed379dd.gif",
       "meta": "Eyecandy · Arc Movement",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-158005",
@@ -2035,7 +2033,7 @@
       "url": "https://shot.cafe/tag/golden+hour#the-new-world-2005/the-new-world-2005-4065",
       "thumbnail": "https://shot.cafe/images/t/the-new-world-2005-4065.jpg",
       "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-flash-cut",
@@ -2066,7 +2064,7 @@
       "url": "https://eyecannndy.com/technique/flash-cut",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/18/giphy-2023-03-31T204728.459/f832cb33398fbf18abd749f780226809.gif",
       "meta": "Eyecandy · Flash Cut",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-155934",
@@ -2124,7 +2122,7 @@
       "url": "https://shot.cafe/tag/golden+hour#cloud-atlas-2012/cloud-atlas-2012-4931",
       "thumbnail": "https://shot.cafe/images/t/cloud-atlas-2012-4931.jpg",
       "meta": "ShotCafe · Tag Golden Hour",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-echo-printing",
@@ -2154,7 +2152,7 @@
       "url": "https://eyecannndy.com/technique/echo-printing",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/19/Vincent_Haycock_-_Echo_printing/e6b9699aac7dda693638c35210f39bec.gif",
       "meta": "Eyecandy · Echo Printing",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-160522",
@@ -2210,7 +2208,7 @@
       "url": "https://shot.cafe/tag/wide+shot#life-is-beautiful-1997/life-is-beautiful-1997-232",
       "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-232.jpg",
       "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-double-exposure",
@@ -2240,7 +2238,7 @@
       "url": "https://eyecannndy.com/technique/double-exposure",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/09/original_46a9b40f0d0204adbcd97faaf80fff9c/1b7e1664a491067ff7a267aa853e54de.gif",
       "meta": "Eyecandy · Double Exposure",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "fg-154057",
@@ -2296,7 +2294,7 @@
       "url": "https://shot.cafe/tag/wide+shot#life-is-beautiful-1997/life-is-beautiful-1997-237",
       "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-237.jpg",
       "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-bolt-cam",
@@ -2327,7 +2325,7 @@
       "url": "https://eyecannndy.com/technique/bolt-cam",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/25/Dave_Meyers_-_Bolt_Cam/6d040c1ac8ecbc62bab4d21c522e5509.gif",
       "meta": "Eyecandy · Bolt Cam",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-333",
@@ -2354,7 +2352,7 @@
       "url": "https://shot.cafe/tag/wide+shot#one-flew-over-the-cuckoo-s-nest-1975/one-flew-over-the-cuckoo-s-nest-1975-333",
       "thumbnail": "https://shot.cafe/images/t/one-flew-over-the-cuckoo-s-nest-1975-333.jpg",
       "meta": "ShotCafe · Tag Wide Shot",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-zoom-in",
@@ -2384,7 +2382,7 @@
       "url": "https://eyecannndy.com/technique/zoom-in",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/19/Fiona_Jane_-_Crash_Zoom/65b65eb8ed8c913d8c0432c1a5a3279c.gif",
       "meta": "Eyecandy · Crash Zoom / Push In",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-451",
@@ -2413,7 +2411,7 @@
       "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-451",
       "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-451.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-step-printing",
@@ -2443,7 +2441,7 @@
       "url": "https://eyecannndy.com/technique/step-printing",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/14/trimediting_281860788_551948849654096_4709793541408963767_n_1/3add4a13563f295d922012c55d5648ad.gif",
       "meta": "Eyecandy · Step Printing",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-464",
@@ -2472,7 +2470,7 @@
       "url": "https://shot.cafe/tag/window#leon-the-professional-1994/leon-the-professional-1994-464",
       "thumbnail": "https://shot.cafe/images/t/leon-the-professional-1994-464.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-worms-eye",
@@ -2501,7 +2499,7 @@
       "url": "https://eyecannndy.com/technique/worms-eye",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/03/19/Luciana_Baldovino_-_Object_POV/51cac2e11a4c91686fe1364702d08b8c.gif",
       "meta": "Eyecandy · Worm's Eye / Object POV",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-697",
@@ -2530,7 +2528,7 @@
       "url": "https://shot.cafe/tag/window#the-place-beyond-the-pines-2012/the-place-beyond-the-pines-2012-697",
       "thumbnail": "https://shot.cafe/images/t/the-place-beyond-the-pines-2012-697.jpg",
       "meta": "ShotCafe · Tag Window",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-locked-on",
@@ -2558,7 +2556,7 @@
       "url": "https://eyecannndy.com/technique/locked-on",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2023/12/23/Mar-31-202321-05-57/9c18a31da91796a30f02e578da2b94d8.gif",
       "meta": "Eyecandy · Locked On",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-614",
@@ -2586,7 +2584,7 @@
       "url": "https://shot.cafe/tag/eyes#fight-club-1999/fight-club-1999-614",
       "thumbnail": "https://shot.cafe/images/t/fight-club-1999-614.jpg",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "ec-fixed-camera",
@@ -2614,7 +2612,7 @@
       "url": "https://eyecannndy.com/technique/fixed-camera",
       "thumbnail": "https://asset.eyecannndy.com/media/CACHE/images/technique/thumb/2024/02/20/Andrew_Niccol_-_Extreme_Close-Up/40d1ac5b55b6228ae2ed5f5dd51ba9ff.gif",
       "meta": "Eyecandy · Fixed Camera",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-856",
@@ -2642,7 +2640,7 @@
       "url": "https://shot.cafe/tag/eyes#gravity-2013/gravity-2013-856",
       "thumbnail": "https://shot.cafe/images/t/gravity-2013-856.jpg",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1544",
@@ -2670,7 +2668,7 @@
       "url": "https://shot.cafe/tag/eyes#the-diving-bell-and-the-butterfly-2007/the-diving-bell-and-the-butterfly-2007-1544",
       "thumbnail": "https://shot.cafe/images/t/the-diving-bell-and-the-butterfly-2007-1544.png",
       "meta": "ShotCafe · Tag Eyes",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-733",
@@ -2699,7 +2697,7 @@
       "url": "https://shot.cafe/tag/portrait#the-master-2012/the-master-2012-733",
       "thumbnail": "https://shot.cafe/images/t/the-master-2012-733.jpg",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-2164",
@@ -2728,7 +2726,7 @@
       "url": "https://shot.cafe/tag/portrait#the-royal-tenenbaums-2001/the-royal-tenenbaums-2001-2164",
       "thumbnail": "https://shot.cafe/images/t/the-royal-tenenbaums-2001-2164.png",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-3745",
@@ -2757,7 +2755,7 @@
       "url": "https://shot.cafe/tag/portrait#rushmore-1998/rushmore-1998-3745",
       "thumbnail": "https://shot.cafe/images/t/rushmore-1998-3745.png",
       "meta": "ShotCafe · Tag Portrait",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-230",
@@ -2787,7 +2785,7 @@
       "url": "https://shot.cafe/tag/night#life-is-beautiful-1997/life-is-beautiful-1997-230",
       "thumbnail": "https://shot.cafe/images/t/life-is-beautiful-1997-230.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-342",
@@ -2817,7 +2815,7 @@
       "url": "https://shot.cafe/tag/night#one-flew-over-the-cuckoo-s-nest-1975/one-flew-over-the-cuckoo-s-nest-1975-342",
       "thumbnail": "https://shot.cafe/images/t/one-flew-over-the-cuckoo-s-nest-1975-342.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-387",
@@ -2847,7 +2845,7 @@
       "url": "https://shot.cafe/tag/night#the-green-mile-1999/the-green-mile-1999-387",
       "thumbnail": "https://shot.cafe/images/t/the-green-mile-1999-387.jpg",
       "meta": "ShotCafe · Tag Night",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-608",
@@ -2875,7 +2873,7 @@
       "url": "https://shot.cafe/tag/stairs#fight-club-1999/fight-club-1999-608",
       "thumbnail": "https://shot.cafe/images/t/fight-club-1999-608.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-845",
@@ -2903,7 +2901,7 @@
       "url": "https://shot.cafe/tag/stairs#synecdoche-new-york-2012/synecdoche-new-york-2012-845",
       "thumbnail": "https://shot.cafe/images/t/synecdoche-new-york-2012-845.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     },
     {
       "id": "sc-1050",
@@ -2931,7 +2929,7 @@
       "url": "https://shot.cafe/tag/stairs#bronson-2008/bronson-2008-1050",
       "thumbnail": "https://shot.cafe/images/t/bronson-2008-1050.jpg",
       "meta": "ShotCafe · Tag Stairs",
-      "addedAt": "2026-12-14"
+      "addedAt": "2026-12-21"
     }
   ]
 }
